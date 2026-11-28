@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "12:33:10 AM 29-11-2026",
-  "total_matches": 120,
-  "live_match": 3,
+  "last_update_time": "01:03:05 AM 29-11-2026",
+  "total_matches": 119,
+  "live_match": 6,
   "matches": [
     {
       "status": "LIVE",
@@ -52,9 +52,9 @@
         },
         {
           "channel_name": "AUVIO SPORTS - AQ",
-          "stream_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/1cd70056.isml/.mpd?t=2026-11-08T16:25:00.000",
-          "kid": "92103dbd34b2430eaf2cb24c68c2bac3",
-          "key": "897328898d0de93cd7fb8598a4b75f09"
+          "stream_url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/5b82531f.isml/.mpd?t=2026-11-28T17:48:00.000",
+          "kid": "0d5077c4da0c4a0489264261ddf4c16a",
+          "key": "6bcf2f3f8db620d8b26e8283f8a70e18"
         },
         {
           "channel_name": "SETANTA SPORTS AQ",
@@ -103,8 +103,16 @@
       },
       "streams": [
         {
-          "channel_name": "DAZN SPORTS HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/59448/load-playlist-multi?"
+          "channel_name": "DAZN HD Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61247\\/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61248/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi"
         },
         {
           "channel_name": "DAZN FHD",
@@ -113,6 +121,76 @@
         {
           "channel_name": "DAZN SD",
           "stream_url": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/KIKIKIAA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Snooker",
+      "event_name": "SNOOKER Vs SNOOKER",
+      "eventInfo": {
+        "teamA": "SNOOKER",
+        "teamB": "SNOOKER",
+        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "eventName": "UK Championship",
+        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "startTime": "29/11/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "EUROSPORT EN - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
+          "kid": "8c17752768447a2ff801b87f7a390781",
+          "key": "90375b77c0f6d271caef3c8accd4f1ae"
+        },
+        {
+          "channel_name": "EUROSPORT CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "EUROSPORT RU - AQ",
+          "stream_url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Darts",
+      "event_name": "Darts Vs Darts",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Player Championship FINAL",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "29/11/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "MAIN STAGE FHD",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "BOARD 2 FHD",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/TFFF.m3u8"
         }
       ]
     },
@@ -139,7 +217,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Houston Dynamo Vs San Jose Earthquakes",
       "eventInfo": {
@@ -155,6 +233,10 @@
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
         }
       ]
     },
@@ -175,6 +257,10 @@
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
         }
       ]
     },
@@ -515,6 +601,10 @@
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
         }
       ]
     },
@@ -573,6 +663,18 @@
       },
       "streams": [
         {
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "kid": "1a5df53609ebc9857898c490f4724918",
+          "key": "77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "channel_name": "Sky Sport Mix - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+          "key": "a883237ef30932b731f71aa59a0805c0"
+        },
+        {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
         }
@@ -615,6 +717,10 @@
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
         }
       ]
     },
@@ -635,6 +741,10 @@
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
         }
       ]
     },
@@ -655,6 +765,10 @@
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
         }
       ]
     },
@@ -802,6 +916,12 @@
         "startTime": "29/11/2026 07:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "kid": "1444f4235529f183f0a5a486befe9cdb",
+          "key": "e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
@@ -1059,6 +1179,54 @@
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://dai.google.com/linear/hls/event/yaROyE-bScOVYZWWXQoBdQ/master.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "ILT T20 Vs ILT T20",
+      "eventInfo": {
+        "teamA": "ILT T20",
+        "teamB": "ILT T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+        "eventName": "International League T20",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
+        "startTime": "29/11/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
+          "kid": "7da4cf4e5d70d08dc105a46fe42944f1",
+          "key": "70b38fae5d9baf9b4cedfd568bb442a6"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "TAMASHA PRO AQ",
+          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
+        },
+        {
+          "channel_name": "UNITE8 HIN HD",
+          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
+        },
+        {
+          "channel_name": "ZEE ZEST IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
+          "key": "ac0b546c754884618e5b2c2c986e4735"
+        },
+        {
+          "channel_name": "UNITE8 SPORTS IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "kid": "d5859726f4804398b37aa6eb9d571a4f",
+          "key": "11c43967054ad1765d919f854889912f"
         }
       ]
     },
@@ -2572,44 +2740,6 @@
     },
     {
       "status": "FINISHED",
-      "Category": "Snooker",
-      "event_name": "SNOOKER Vs SNOOKER",
-      "eventInfo": {
-        "teamA": "SNOOKER",
-        "teamB": "SNOOKER",
-        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "eventName": "International Championship",
-        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "startTime": "08/11/2026 12:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "EUROSPORT EN - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
-          "kid": "8c17752768447a2ff801b87f7a390781",
-          "key": "90375b77c0f6d271caef3c8accd4f1ae"
-        },
-        {
-          "channel_name": "EUROSPORT CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
-          "kid": "11223344556677889900112233445566",
-          "key": "4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "EUROSPORT RU - AQ",
-          "stream_url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
       "Category": "Cycling",
       "event_name": "Tour De France Vs Tour De France",
       "eventInfo": {
@@ -3204,34 +3334,6 @@
     },
     {
       "status": "FINISHED",
-      "Category": "Darts",
-      "event_name": "Darts Vs Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Player Championship FINAL",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "28/11/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "MAIN STAGE FHD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "BOARD 2 FHD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/TFFF.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
       "Category": "Football",
       "event_name": "Venezia Vs Bologna",
       "eventInfo": {
@@ -3645,54 +3747,6 @@
     {
       "status": "FINISHED",
       "Category": "Cricket",
-      "event_name": "ILT T20 Vs ILT T20",
-      "eventInfo": {
-        "teamA": "ILT T20",
-        "teamB": "ILT T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-        "eventName": "International League T20",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-        "startTime": "28/11/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/saegpmsaey/out/v1/4efa6a026d044bc7b8731477db044d85/cenc.mpd",
-          "kid": "7da4cf4e5d70d08dc105a46fe42944f1",
-          "key": "70b38fae5d9baf9b4cedfd568bb442a6"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "TAMASHA PRO AQ",
-          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
-        },
-        {
-          "channel_name": "UNITE8 HIN HD",
-          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
-        },
-        {
-          "channel_name": "ZEE ZEST IN",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
-          "key": "ac0b546c754884618e5b2c2c986e4735"
-        },
-        {
-          "channel_name": "UNITE8 SPORTS IN",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "kid": "d5859726f4804398b37aa6eb9d571a4f",
-          "key": "11c43967054ad1765d919f854889912f"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Cricket",
       "event_name": "Italia T10 Vs Italia T10",
       "eventInfo": {
         "teamA": "Italia T10",
@@ -3756,52 +3810,6 @@
     },
     {
       "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Angers Vs RC Lens",
-      "eventInfo": {
-        "teamA": "Angers",
-        "teamB": "RC Lens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1684/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1648/image",
-        "eventName": "Ligue 1",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "startTime": "28/11/2026 10:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovc9ckljg8/out/v1/76a556891e9447309205972ad4ae6d48/cenc.mpd",
-          "kid": "f6ee12913c97cb9fe2941ba8b81c5bab",
-          "key": "995b153c1d7c8c486c0116e5b45e4a0d"
-        },
-        {
-          "channel_name": "beIN SPORTS - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "kid": "27759a440e8ad821b800b3de00cd5851",
-          "key": "1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "channel_name": "beIN SPANISH - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-          "kid": "74cbe15488783fab07ff8c702fabafcd",
-          "key": "bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/FFFFFA.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "https://www.rtmpcdn.com/live/d238976a-49a3-446d-ab9d-60f09e474ad5.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
       "Category": "Rugby",
       "event_name": "England Vs New Zealand",
       "eventInfo": {
@@ -3815,13 +3823,7 @@
       },
       "streams": [
         {
-          "channel_name": "RUGBYPASS TV AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/z1mmauev4g/out/v1/40b826b7f7d449559a5e4e3c2ac3fca2/cenc.mpd",
-          "kid": "63a084a354d126bcd099c9eabf0cbb93",
-          "key": "bd2b00bce574c33af46d0538937b3ac3"
-        },
-        {
-          "channel_name": "PZ TV HD",
+          "channel_name": "SM IPTV LIVE",
           "stream_url": ""
         },
         {
@@ -3833,6 +3835,10 @@
         {
           "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.44/hls/R777AAAAAA.m3u8"
+        },
+        {
+          "channel_name": "PZ TV HD",
+          "stream_url": ""
         }
       ]
     },
