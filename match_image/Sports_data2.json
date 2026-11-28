@@ -2,38 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "11:01:41 PM 28-11-2026",
+  "last_update_time": "11:31:41 PM 28-11-2026",
   "total_matches": 152,
-  "live_match": 39,
+  "live_match": 41,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Wales Vs Japan",
-      "eventInfo": {
-        "teamA": "Wales",
-        "teamB": "Japan",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7058/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7955/image",
-        "eventName": "Nations Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34478/image/dark",
-        "startTime": "28/11/2026 07:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "RUGBYPASS TV AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/z1mmauev4g/out/v1/40b826b7f7d449559a5e4e3c2ac3fca2/cenc.mpd",
-          "kid": "63a084a354d126bcd099c9eabf0cbb93",
-          "key": "bd2b00bce574c33af46d0538937b3ac3"
-        },
-        {
-          "channel_name": "STARZPLAY RUGBY AQ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=starzrugby.mpd",
-          "kid": "8828eee88101104595dfcfc9a7962afc",
-          "key": "446853911ec94183d3a4a673192afd21"
-        }
-      ]
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -1069,6 +1041,30 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdjmgerldr/out/v1/13fbb564002948f293a5da8c8c36a00a/cenc.mpd",
+          "kid": "60943ec02f3bd2da2f7a89b4e30b124c",
+          "key": "d74d790f29bdbd30a98e96466784d4cc"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tp12vfucwz/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "kid": "97a149db60d54f69fab9ed60ef7c2070",
+          "key": "ed2c25f30a40cb729ec045e542d01fdc"
+        },
+        {
+          "channel_name": "PEACOCK ES - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/if1b6yheja/out/v1/d6627001ada042449014a391b7da23c0/cenc.mpd",
+          "kid": "00695ab8a3626259119b0ea0658860e7",
+          "key": "7ff4d834432bd3e33f1f141f8b90f856"
+        },
+        {
+          "channel_name": "DAZN ITALIA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8pfr5vwoqb/out/v1/fa741c09d7064a579412124ae20d6b83/cenc.mpd",
+          "kid": "b0dd851b418b1e8424848a85e91c6b41",
+          "key": "3d76f40f19670f7e5168e9c608db3aac"
+        },
+        {
           "channel_name": "beIN SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "kid": "7995c724a13748ed970840a8ab5bb9b3",
@@ -1079,6 +1075,10 @@
           "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
           "kid": "11223344556677889900112233445566",
           "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/TTTTUAAQQQQQAQA.m3u8"
         }
       ]
     },
@@ -1097,8 +1097,22 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jn2ofkx3at/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+          "kid": "ea52c5a01f5735dc8b82f6b6acae8583",
+          "key": "73a08638449831101e9f36e009a33615"
+        },
+        {
           "channel_name": "SKY SPORTS PL - AQ",
           "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+        },
+        {
+          "channel_name": "USA NETWORK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61269/load-playlist-multi?"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.59/hls/D3333.m3u8"
         }
       ]
     },
@@ -1117,8 +1131,10 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok"
+          "channel_name": "LaLiga Hypermotion",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "kid": "a88617e904504ee291f49f0e60a51d49",
+          "key": "17f92d59fde3b6d2bf4ffb48e8ca720a"
         }
       ]
     },
@@ -1137,8 +1153,8 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok"
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/FVFVFVAAAA.m3u8"
         }
       ]
     },
@@ -1157,8 +1173,12 @@
       },
       "streams": [
         {
-          "channel_name": "Main Stream",
+          "channel_name": "SM IPTV Live [FHD]",
           "stream_url": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/FVFVFVA.m3u8"
         }
       ]
     },
@@ -1177,10 +1197,20 @@
       },
       "streams": [
         {
+          "channel_name": "SKY BUNDESLIGA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
+          "kid": "28c270de72ed2ffab8b477c2f3d35c61",
+          "key": "dfe35a85f9ba6326a2f9f8514bac99b8"
+        },
+        {
           "channel_name": "Sky Top Event- AQ",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
           "kid": "368bd4ebe301406897324bc777650411",
           "key": "69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/FVFVFVAAAAQQQ.m3u8"
         }
       ]
     },
@@ -1199,6 +1229,12 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fj6jbnbap5/out/v1/50e273cb673144cead55dc926a6a1626/cenc.mpd",
+          "kid": "2c7b5426bb1b2d35b84d652350fb9657",
+          "key": "d66f5bf62b19bb7d3a3cb2eda943283c"
+        },
+        {
           "channel_name": "beIN SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
           "kid": "0b42be2664d7e811d04f3e504e0924c5",
@@ -1209,11 +1245,19 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "kid": "1a5df53609ebc9857898c490f4724918",
           "key": "77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "channel_name": "ESPN DEPORTES HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61271/load-playlist-multi?"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/FVFVFVAAAAQQQQ.m3u8"
         }
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Motherwell Vs Hibernian",
       "eventInfo": {
@@ -1239,7 +1283,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "PSV Eindhoven Vs Go Ahead Eagles",
       "eventInfo": {
@@ -1261,7 +1305,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Académico Viseu FC Vs FC Alverca",
       "eventInfo": {
@@ -5007,6 +5051,34 @@
         {
           "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/R777AAAAA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Rugby",
+      "event_name": "Wales Vs Japan",
+      "eventInfo": {
+        "teamA": "Wales",
+        "teamB": "Japan",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7058/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7955/image",
+        "eventName": "Nations Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34478/image/dark",
+        "startTime": "28/11/2026 07:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "RUGBYPASS TV AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/z1mmauev4g/out/v1/40b826b7f7d449559a5e4e3c2ac3fca2/cenc.mpd",
+          "kid": "63a084a354d126bcd099c9eabf0cbb93",
+          "key": "bd2b00bce574c33af46d0538937b3ac3"
+        },
+        {
+          "channel_name": "STARZPLAY RUGBY AQ",
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=starzrugby.mpd",
+          "kid": "8828eee88101104595dfcfc9a7962afc",
+          "key": "446853911ec94183d3a4a673192afd21"
         }
       ]
     }
