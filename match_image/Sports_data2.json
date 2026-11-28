@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "01:31:43 AM 29-11-2026",
-  "total_matches": 120,
-  "live_match": 13,
+  "last_update_time": "02:01:40 AM 29-11-2026",
+  "total_matches": 113,
+  "live_match": 16,
   "matches": [
     {
       "status": "LIVE",
@@ -237,50 +237,36 @@
         {
           "channel_name": "SM IPTV Live [FHD]",
           "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Inter Vs Genoa",
-      "eventInfo": {
-        "teamA": "Inter",
-        "teamB": "Genoa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "29/11/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok"
         },
         {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": ""
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/F888AAAQQQQ.m3u8"
         }
       ]
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "OGC Nice Vs Troyes",
+      "event_name": "VfL Osnabrück Vs Hannover 96",
       "eventInfo": {
-        "teamA": "OGC Nice",
-        "teamB": "Troyes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image",
-        "eventName": "Ligue 1",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "startTime": "29/11/2026 01:45:00 AM"
+        "teamA": "VfL Osnabrück",
+        "teamB": "Hannover 96",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "29/11/2026 01:30:00 AM"
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok"
+          "channel_name": "SKY BUNDESLIGA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
+          "kid": "5e0ee93e86d783f011561f18ff8f34e6",
+          "key": "b570eceee332c7e50f87fca1f51e0966"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/F888AAAQQQQaa.m3u8"
         }
       ]
     },
@@ -299,10 +285,124 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iosa11slym/out/v1/997204310ad147b0b6ff82b271fb9973/cenc.mpd",
+          "kid": "89956aaf15db3d850c990ebb7ad3753b",
+          "key": "b17f2dd553d1a0001eb2062d3e89723a"
+        },
+        {
           "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zalscfkmgz/out/v1/d201b484a6c2462f93f0657d0830da86/cenc.mpd",
+          "kid": "49e47fc5f1dd849c1ff3b13478f997b3",
+          "key": "08d1b66dc74815a6cf2fd9e352683571"
+        },
+        {
+          "channel_name": "beIN SPORTS ES - AQ",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
           "kid": "74cbe15488783fab07ff8c702fabafcd",
           "key": "bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/giiiaa.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Inter Vs Genoa",
+      "eventInfo": {
+        "teamA": "Inter",
+        "teamB": "Genoa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "29/11/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjgblhqg4e/out/v1/73111f2c71d64ee49763a5b2fe0f548c/cenc.mpd",
+          "kid": "a956e7d36e105545ad105a84e504b17a",
+          "key": "1ae82a08a3682865e58b866966ff6e29"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vxphftcacq/out/v1/e7d40316d6e94da3bccd41feb8221579/cenc.mpd",
+          "kid": "d9b908ea4f0da6f8d9161c79de082390",
+          "key": "3850d01fc645ce710cda957d77236f67"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+          "key": "3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "PEACOCK ES - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eph7jzwpo0/out/v1/9373f6abfd094e92a5e11be76a6fac71/cenc.mpd",
+          "kid": "923313b1f03837058ef434711fbcd754",
+          "key": "32897814daac427f2257d82e957c2f29"
+        },
+        {
+          "channel_name": "DAZN ITALIA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csoafsmhaj/out/v1/5871a11b7dc04e48851c91b007c4cca0/cenc.mpd",
+          "kid": "8ff4d4ddc6d2c83fc6f752d9dd905304",
+          "key": "5f4feb36b57833d758c87d6e420ab6e4"
+        },
+        {
+          "channel_name": "beIN ENGLISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "kid": "7995c724a13748ed970840a8ab5bb9b3",
+          "key": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "FUBO SPORTS HD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "kid": "42f72c025dd53039244adc13b7e31dad",
+          "key": "a7bd941a19f6dd14f3004a623a6ad3a1"
+        },
+        {
+          "channel_name": "SPORT 1 CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61294\\/load-playlist-multi"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/giiiaaqqq.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "OGC Nice Vs Troyes",
+      "eventInfo": {
+        "teamA": "OGC Nice",
+        "teamB": "Troyes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "29/11/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ab3qv8lw6t/out/v1/4f0c9a2e5a9649149cc1809592f23ef9/cenc.mpd",
+          "kid": "835dc8c596af09a4eb181bc8644eef43",
+          "key": "22825b882bb213fce28990e47760cdeb"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/giiia.m3u8"
         }
       ]
     },
@@ -321,8 +421,20 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok"
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u3sitiwrdh/out/v1/1a8b58d863a4491c840558e369c7f9ad/cenc.mpd",
+          "kid": "b8278f54637512093cbf0e5173098006",
+          "key": "7cec3d5c9813fdc82ae1f965e11801e5"
+        },
+        {
+          "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/widvcbyhyu/out/v1/f2b6e6971f8842418e19cba76875c208/cenc.mpd",
+          "kid": "6fb0ddc7e384e78dea1868457c21fc7d",
+          "key": "88f26e97ed7f41070644f8519fd4d2ae"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/giii.m3u8"
         }
       ]
     },
@@ -341,8 +453,20 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok"
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r8y7vvoval/out/v1/771eb68ad6ae4be98197193dba86ad6f/cenc.mpd",
+          "kid": "52f8b206bf5fb5c7cfb8684b598aaaf4",
+          "key": "a6bd77f2a7ef47d7484ca01c1d99c334"
+        },
+        {
+          "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ppucta932p/out/v1/e91cb5403bad44fe8826aaea007c652e/cenc.mpd",
+          "kid": "4b17f5cd91d6b9dde66cf11dac2c7805",
+          "key": "ffc6dd5e62c688c5f8e131649df94a2d"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/F888AAAQQQQaaa.m3u8"
         }
       ]
     },
@@ -360,6 +484,12 @@
         "startTime": "29/11/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ygfug1shxj/out/v1/93ba7474ae0244039bec850154d4b244/cenc.mpd",
+          "kid": "f77dc77e68829af856efb7e25bca045e",
+          "key": "8dd9b4428e1e659b059133f9fe33c568"
+        },
         {
           "channel_name": "TSN SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
@@ -389,6 +519,32 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
           "kid": "34475edab991ad5e92548aebd710410a",
           "key": "501b209cccd323ac00bf5ac15b406cb4"
+        },
+        {
+          "channel_name": "FANCODE HD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
+          "kid": "286eb7dc538143790fa9913639531920",
+          "key": "e3f5cb08d14d9e9c08438c673819540f"
+        },
+        {
+          "channel_name": "ESPN DEPORTES HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61298/load-playlist-multi?"
+        },
+        {
+          "channel_name": "BeIN Arabic HD",
+          "stream_url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8"
+        },
+        {
+          "channel_name": "SM IPTV HD",
+          "stream_url": "https://www.rtmpcdn.com/live/migu5.m3u8"
+        },
+        {
+          "channel_name": "BeIN Arabic SD",
+          "stream_url": "https://ylp.akhbarnewscdn.store/cdn/master.m3u8"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.44/hls/FNNN.m3u8"
         }
       ]
     },
@@ -415,7 +571,29 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Real Valladolid Vs Real Sociedad B",
+      "eventInfo": {
+        "teamA": "Real Valladolid",
+        "teamB": "Real Sociedad B",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "29/11/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LaLiga Hypermotion",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "kid": "a88617e904504ee291f49f0e60a51d49",
+          "key": "17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Vitória SC Vs CF Estrela Amadora",
       "eventInfo": {
@@ -1425,26 +1603,6 @@
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "Ok"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Eintracht Braunschweig Vs VfL Wolfsburg",
-      "eventInfo": {
-        "teamA": "Eintracht Braunschweig",
-        "teamB": "VfL Wolfsburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2557/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2524/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "29/11/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Main Stream",
-          "stream_url": ""
         }
       ]
     },
@@ -3979,306 +4137,6 @@
         {
           "channel_name": "PZ TV HD",
           "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Ipswich Town Vs Aston Villa",
-      "eventInfo": {
-        "teamA": "Ipswich Town",
-        "teamB": "Aston Villa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "28/11/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jn2ofkx3at/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
-          "kid": "ea52c5a01f5735dc8b82f6b6acae8583",
-          "key": "73a08638449831101e9f36e009a33615"
-        },
-        {
-          "channel_name": "SKY SPORTS PL - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
-        },
-        {
-          "channel_name": "USA NETWORK HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61269/load-playlist-multi?"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://www.rtmpcdn.com/live/5a9cda05-3611-4759-b0d1-70ccde703dc3.m3u8"
-        },
-        {
-          "channel_name": "LOW SERVER",
-          "stream_url": "http://193.47.62.59/hls/D3333.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Eibar Vs Burgos Club de Fútbol",
-      "eventInfo": {
-        "teamA": "Eibar",
-        "teamB": "Burgos Club de Fútbol",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "28/11/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LaLiga Hypermotion",
-          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "kid": "a88617e904504ee291f49f0e60a51d49",
-          "key": "17f92d59fde3b6d2bf4ffb48e8ca720a"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251118_english_hls_b52a318e9f33808_1ta-di_h264/index.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/FVFVFVAA.m3u8"
-        },
-        {
-          "channel_name": "PZ TV HD",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Al-Ahli Vs Al-Taawoun",
-      "eventInfo": {
-        "teamA": "Al-Ahli",
-        "teamB": "Al-Taawoun",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "28/11/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nu9lmcfehr/out/v1/a64019ce0dec406a8cb5887d9cf4c656/cenc.mpd",
-          "kid": "fa97cd41f480c64d263549038b855fd2",
-          "key": "bd9ab8735a2ac117c4f77d9862510d8c"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250973_english_hls_357cacc57522237_1ta-di_h264/index.m3u8"
-        },
-        {
-          "channel_name": "PZ TV HD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "LOW SERVER",
-          "stream_url": "http://193.47.62.50/hls/FVFVFVAAAA.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/FVFVFVAAAA.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Charlotte FC Vs Chicago Fire",
-      "eventInfo": {
-        "teamA": "Charlotte FC",
-        "teamB": "Chicago Fire",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/404108/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2505/image",
-        "eventName": "MLS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "28/11/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/FVFVFVA.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "https://www.rtmpcdn.com/live/6bb289ec-5111-4049-8994-590f323f1825.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "VfB Stuttgart Vs Eintracht Frankfurt",
-      "eventInfo": {
-        "teamA": "VfB Stuttgart",
-        "teamB": "Eintracht Frankfurt",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "28/11/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
-          "kid": "28c270de72ed2ffab8b477c2f3d35c61",
-          "key": "dfe35a85f9ba6326a2f9f8514bac99b8"
-        },
-        {
-          "channel_name": "Sky Top Event- AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61270\\/load-playlist-multi"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/61270/simplefuturetower92/caxi"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/FVFVFVAAAAQQQ.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "https://www.rtmpcdn.com/live/39ffee4f-8788-4d4d-8b25-0f93654418bc.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Elche Vs Atlético Madrid",
-      "eventInfo": {
-        "teamA": "Elche",
-        "teamB": "Atlético Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2846/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "28/11/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fj6jbnbap5/out/v1/50e273cb673144cead55dc926a6a1626/cenc.mpd",
-          "kid": "2c7b5426bb1b2d35b84d652350fb9657",
-          "key": "d66f5bf62b19bb7d3a3cb2eda943283c"
-        },
-        {
-          "channel_name": "beIN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "kid": "0b42be2664d7e811d04f3e504e0924c5",
-          "key": "ae24090123b8c72ac5404dc152847cb8"
-        },
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "kid": "1a5df53609ebc9857898c490f4724918",
-          "key": "77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        },
-        {
-          "channel_name": "ESPN DEPORTES HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61271/load-playlist-multi?"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/61271/simplefuturetower92/caxi"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/FVFVFVAAAAQQQQ.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "https://www.rtmpcdn.com/live/86b34f09-f23d-44fd-8bcd-de8778ca1703.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Motherwell Vs Hibernian",
-      "eventInfo": {
-        "teamA": "Motherwell",
-        "teamB": "Hibernian",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2346/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2354/image",
-        "eventName": "Scottish Premiership",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "28/11/2026 11:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "kid": "1444f4235529f183f0a5a486befe9cdb",
-          "key": "e5e3fec67a1bb3472a2089c8a0a2557f"
-        },
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL 2 AQ",
-          "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/HTTTT.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "PSV Eindhoven Vs Go Ahead Eagles",
-      "eventInfo": {
-        "teamA": "PSV Eindhoven",
-        "teamB": "Go Ahead Eagles",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2979/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "28/11/2026 11:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "kid": "0ad4080cdff8c60b1233b22087f0b340",
-          "key": "285f129c5eca01dd08a5d5a14ad801c8"
         }
       ]
     }
