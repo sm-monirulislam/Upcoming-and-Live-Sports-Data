@@ -2,38 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "07:01:38 AM 29-11-2026",
+  "last_update_time": "07:31:42 AM 29-11-2026",
   "total_matches": 139,
-  "live_match": 22,
+  "live_match": 24,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Philadelphia Union Vs New England Revolution",
-      "eventInfo": {
-        "teamA": "Philadelphia Union",
-        "teamB": "New England Revolution",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39833/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
-        "eventName": "MLS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "29/11/2026 03:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/FUUUQQQQ.m3u8"
-        }
-      ]
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -641,7 +613,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Wellington Phoenix Vs Adelaide United",
       "eventInfo": {
@@ -661,7 +633,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Colorado Avalanche Vs San Jose Sharks",
       "eventInfo": {
@@ -685,7 +657,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Los Angeles Kings Vs Anaheim Ducks",
       "eventInfo": {
@@ -4413,6 +4385,34 @@
         {
           "channel_name": "SM IPTV Live [FHD]",
           "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Philadelphia Union Vs New England Revolution",
+      "eventInfo": {
+        "teamA": "Philadelphia Union",
+        "teamB": "New England Revolution",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39833/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
+        "eventName": "MLS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "29/11/2026 03:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/FUUUQQQQ.m3u8"
         }
       ]
     }
