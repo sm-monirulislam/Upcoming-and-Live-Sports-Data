@@ -2,10 +2,36 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "07:31:25 PM 02-12-2026",
+  "last_update_time": "08:01:20 PM 02-12-2026",
   "total_matches": 88,
   "live_match": 8,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "ICC Women's Vs Trophy Schedule",
+      "eventInfo": {
+        "teamA": "ICC Women's",
+        "teamB": "Trophy Schedule",
+        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
+        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+        "eventName": "ICC Women's Championship Trophy Schedule",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
+        "startTime": "02/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW SPORTS",
+          "stream_url": "https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
+          "kid": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
+          "channel_name": "WILLOW2 SPORTS HD",
+          "stream_url": ""
+        }
+      ]
+    },
     {
       "status": "LIVE",
       "Category": "Other",
@@ -435,32 +461,6 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "ICC Women's Vs Trophy Schedule",
-      "eventInfo": {
-        "teamA": "ICC Women's",
-        "teamB": "Trophy Schedule",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-        "eventName": "ICC Women's Championship Trophy Schedule",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
-        "startTime": "02/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW SPORTS",
-          "stream_url": "https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
-          "kid": "290e09c837da78d5cd961978d390515c",
-          "key": "b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "channel_name": "WILLOW2 SPORTS HD",
-          "stream_url": ""
         }
       ]
     },
