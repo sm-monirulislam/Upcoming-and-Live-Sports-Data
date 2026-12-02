@@ -2,50 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "05:01:52 AM 03-12-2026",
+  "last_update_time": "05:31:50 AM 03-12-2026",
   "total_matches": 110,
-  "live_match": 5,
+  "live_match": 7,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Hull City Vs Nottingham Forest",
-      "eventInfo": {
-        "teamA": "Hull City",
-        "teamB": "Nottingham Forest",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "03/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PEACOCK - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd",
-          "kid": "05e6a1a49981d705b725fd27107f06af",
-          "key": "20f01b852169aa801b79c277399f0493"
-        },
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
-          "kid": "c43cc678593742b24d66468d609a83ba",
-          "key": "17632c02d604bc390564aff4eb3e806b"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61661\\/load-playlist-multi"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://play.aarray.cn/rrty/hd-zh-1-4558563_gqzm.m3u8?auth_key=1796242508-0-0-f0fe237d0d6ece6e8638d1e533993fc4&token=b69beba0c2f1b2d8&device=4&platform=rrty"
-        }
-      ]
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -233,7 +193,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "New England Revolution Vs Philadelphia Union",
       "eventInfo": {
@@ -257,7 +217,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Detroit Pistons Vs Memphis Grizzlies",
       "eventInfo": {
@@ -285,7 +245,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Philadelphia 76ers Vs Denver Nuggets",
       "eventInfo": {
@@ -4039,6 +3999,46 @@
         {
           "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Hull City Vs Nottingham Forest",
+      "eventInfo": {
+        "teamA": "Hull City",
+        "teamB": "Nottingham Forest",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "03/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PEACOCK - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd",
+          "kid": "05e6a1a49981d705b725fd27107f06af",
+          "key": "20f01b852169aa801b79c277399f0493"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+          "kid": "c43cc678593742b24d66468d609a83ba",
+          "key": "17632c02d604bc390564aff4eb3e806b"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61661\\/load-playlist-multi"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://play.aarray.cn/rrty/hd-zh-1-4558563_gqzm.m3u8?auth_key=1796242508-0-0-f0fe237d0d6ece6e8638d1e533993fc4&token=b69beba0c2f1b2d8&device=4&platform=rrty"
         }
       ]
     }
