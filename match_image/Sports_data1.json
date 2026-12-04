@@ -2,10 +2,54 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "02:01:20 PM 04-12-2026",
+  "last_update_time": "02:31:16 PM 04-12-2026",
   "total_matches": 214,
-  "live_match": 11,
+  "live_match": 12,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Illawarra Hawks Vs Sydney Kings",
+      "eventInfo": {
+        "teamA": "Illawarra Hawks",
+        "teamB": "Sydney Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3613/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3614/image",
+        "eventName": "NBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "04/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "XTREME+ SD ",
+          "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Preston Lions FC Vs Sydney United 58",
+      "eventInfo": {
+        "teamA": "Preston Lions FC",
+        "teamB": "Sydney United 58",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/262294/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2939/image",
+        "eventName": "Australian Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/29010/image/dark",
+        "startTime": "04/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ]
+    },
     {
       "status": "LIVE",
       "Category": "Other",
@@ -545,50 +589,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Illawarra Hawks Vs Sydney Kings",
-      "eventInfo": {
-        "teamA": "Illawarra Hawks",
-        "teamB": "Sydney Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3613/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3614/image",
-        "eventName": "NBL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "startTime": "04/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "XTREME+ SD ",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Preston Lions FC Vs Sydney United 58",
-      "eventInfo": {
-        "teamA": "Preston Lions FC",
-        "teamB": "Sydney United 58",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/262294/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2939/image",
-        "eventName": "Australian Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/29010/image/dark",
-        "startTime": "04/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Motorsports",
       "event_name": "Formula 1 Vs Formula 1",
       "eventInfo": {
