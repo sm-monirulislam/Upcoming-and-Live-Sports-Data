@@ -2,10 +2,38 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "02:31:19 AM 05-12-2026",
+  "last_update_time": "03:01:18 AM 05-12-2026",
   "total_matches": 230,
   "live_match": 34,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Envigado FC Vs Real Cartagena",
+      "eventInfo": {
+        "teamA": "Envigado FC",
+        "teamB": "Real Cartagena",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6114/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6119/image",
+        "eventName": "Categoría Primera B",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1238/image/dark",
+        "startTime": "05/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "WIN SPORTS+2",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "WIN SPORTS+",
+          "stream_url": ""
+        }
+      ]
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -615,26 +643,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Kauno Žalgiris Vs BC Dubai",
-      "eventInfo": {
-        "teamA": "Kauno Žalgiris",
-        "teamB": "BC Dubai",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6662/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/526165/image",
-        "eventName": "Euroleague",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "05/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "Adam Azim Vs Gabriel Gollaz Valenzuela",
       "eventInfo": {
@@ -1198,34 +1206,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Envigado FC Vs Real Cartagena",
-      "eventInfo": {
-        "teamA": "Envigado FC",
-        "teamB": "Real Cartagena",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6114/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6119/image",
-        "eventName": "Categoría Primera B",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1238/image/dark",
-        "startTime": "05/12/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "WIN SPORTS+2",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "WIN SPORTS+",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Germany Vs Peru",
       "eventInfo": {
         "teamA": "Germany",
@@ -1244,7 +1224,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Argentina Vs Uruguay",
       "eventInfo": {
@@ -6553,6 +6533,26 @@
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "kid": "fa34fa8c90336dd528c7a23871cad1fe",
           "key": "552a78d1aeb74f1650d68255c5749408"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Kauno Žalgiris Vs BC Dubai",
+      "eventInfo": {
+        "teamA": "Kauno Žalgiris",
+        "teamB": "BC Dubai",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6662/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/526165/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "05/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
         }
       ]
     }
