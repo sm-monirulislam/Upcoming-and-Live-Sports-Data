@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "12:31:15 PM 04-12-2026",
+  "last_update_time": "01:01:18 PM 04-12-2026",
   "total_matches": 131,
-  "live_match": 10,
+  "live_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -96,46 +96,6 @@
         },
         {
           "channel_name": "AZECTA HD",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "New South Wales Vs Western Australia",
-      "eventInfo": {
-        "teamA": "New South Wales",
-        "teamB": "Western Australia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187751/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187752/image",
-        "eventName": "Sheffield Shield",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
-        "startTime": "04/12/2026 06:05:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "South Australia Vs Tasmania",
-      "eventInfo": {
-        "teamA": "South Australia",
-        "teamB": "Tasmania",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187750/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187748/image",
-        "eventName": "Sheffield Shield",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
-        "startTime": "04/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
           "stream_url": ""
         }
       ]
@@ -536,7 +496,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Other",
       "event_name": "Winter Sports Vs Winter Sports",
       "eventInfo": {
@@ -3482,6 +3442,46 @@
           "stream_url": "http://193.47.62.41/hls/RIIIAA.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "South Australia Vs Tasmania",
+      "eventInfo": {
+        "teamA": "South Australia",
+        "teamB": "Tasmania",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187750/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187748/image",
+        "eventName": "Sheffield Shield",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
+        "startTime": "04/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "New South Wales Vs Western Australia",
+      "eventInfo": {
+        "teamA": "New South Wales",
+        "teamB": "Western Australia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187751/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187752/image",
+        "eventName": "Sheffield Shield",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
+        "startTime": "04/12/2026 06:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": ""
         }
       ]
     },
