@@ -47,29 +47,39 @@ jobs:
         run: rm -f App/sports_image.py
 
       - name: Commit and Push
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git restore --source=HEAD --staged --worktree -- \
-            match_image/Sports_data1.json \
-            match_image/Sports_data2.json
+          rm -f match_image/Sports_data1.json
+          rm -f match_image/Sports_data2.json
 
-          git add -A -- Sports_data.m3u match_image/
+          mkdir -p /tmp/sports_backup
+          cp Sports_data.m3u /tmp/sports_backup/
+          cp -a match_image /tmp/sports_backup/
 
-          if git diff --cached --quiet; then
-            exit 0
-          fi
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
 
-          git commit -m "Update Sports Data"
+            rm -rf match_image
+            cp -a /tmp/sports_backup/match_image match_image
+            cp /tmp/sports_backup/Sports_data.m3u Sports_data.m3u
 
-          git fetch origin main
+            rm -f match_image/Sports_data1.json
+            rm -f match_image/Sports_data2.json
 
-          if ! git rebase origin/main; then
-            git rebase --abort
-            exit 1
-          fi
+            git add -A -- Sports_data.m3u match_image/
 
-          git push origin HEAD:main
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+
+            git commit -m "Update Sports Data"
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+          done
+
+          exit 1
