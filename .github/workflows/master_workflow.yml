@@ -9,14 +9,8 @@ jobs:
     uses: ./.github/workflows/sports_data1.yml
     secrets: inherit
 
-  sm_main_2nd:
-    needs: sports_data1
-    if: ${{ always() }}
-    uses: ./.github/workflows/sm_main_2nd.yml
-    secrets: inherit
-
   wait_1_minute:
-    needs: sm_main_2nd
+    needs: sports_data1
     if: ${{ always() }}
     runs-on: ubuntu-latest
     steps:
