@@ -2,10 +2,80 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "10:01:33 PM 08-12-2026",
+  "last_update_time": "10:31:19 PM 08-12-2026",
   "total_matches": 100,
-  "live_match": 21,
+  "live_match": 20,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Šiauliai Vs Fraport Skyliners Frankfurt",
+      "eventInfo": {
+        "teamA": "Šiauliai",
+        "teamB": "Fraport Skyliners Frankfurt",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/25759/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3530/image",
+        "eventName": "Eurocup",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
+        "startTime": "08/12/2026 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Handball",
+      "event_name": "Switzerland Vs Romania",
+      "eventInfo": {
+        "teamA": "Switzerland",
+        "teamB": "Romania",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38452/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6873/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "08/12/2026 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "STREAM TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/NCCCAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Ascoli Vs Juve Stabia",
+      "eventInfo": {
+        "teamA": "Ascoli",
+        "teamB": "Juve Stabia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2707/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5324/image",
+        "eventName": "Serie B",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "08/12/2026 10:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/NCCCAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/NCCCAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ]
+    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -56,8 +126,17 @@
       },
       "streams": [
         {
+          "channel_name": "FANCODE2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
           "channel_name": "HD QUICKLY ",
-          "stream_url": "https://hdl4.hzzdkj.cn/live/30205969.m3u8"
+          "stream_url": "https://hdl4.hzzdkj.cn/live/30205969.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         },
         {
           "channel_name": "SERVER TV+ HD",
@@ -301,86 +380,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "L.R. Vicenza Vs Mantova",
-      "eventInfo": {
-        "teamA": "L.R. Vicenza",
-        "teamB": "Mantova",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2722/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2770/image",
-        "eventName": "Serie B",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "08/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX SOCCER+ HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-          "kid": "f8fdf8031d531408db74b2d53586a6c6",
-          "key": "a096cfe8d70581cbd649a0fb9e5c6c9f"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/vddddqq.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Aston Villa U19 Vs Paris Saint-Germain U19",
-      "eventInfo": {
-        "teamA": "Aston Villa U19",
-        "teamB": "Paris Saint-Germain U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/90122/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/90138/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "startTime": "08/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Manchester United U19 Vs RB Leipzig U19",
-      "eventInfo": {
-        "teamA": "Manchester United U19",
-        "teamB": "RB Leipzig U19",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/120848/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/136294/image",
-        "eventName": "UEFA Youth League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-        "startTime": "08/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/vddddqqq.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "HD QUALITY ",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
       "Category": "Other",
       "event_name": "Horse Racing Vs Horse Racing",
       "eventInfo": {
@@ -596,76 +595,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Ascoli Vs Juve Stabia",
-      "eventInfo": {
-        "teamA": "Ascoli",
-        "teamB": "Juve Stabia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2707/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5324/image",
-        "eventName": "Serie B",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "08/12/2026 10:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/NCCCAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/NCCCAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Šiauliai Vs Fraport Skyliners Frankfurt",
-      "eventInfo": {
-        "teamA": "Šiauliai",
-        "teamB": "Fraport Skyliners Frankfurt",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3530/image",
-        "eventName": "Eurocup",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/141/image/dark",
-        "startTime": "08/12/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "Switzerland Vs Romania",
-      "eventInfo": {
-        "teamA": "Switzerland",
-        "teamB": "Romania",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38452/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6873/image",
-        "eventName": "European Championship Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
-        "startTime": "08/12/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "STREAM TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/NCCCAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "SK Slavia Praha Vs Surne Bilbao Basket",
       "eventInfo": {
@@ -773,7 +702,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Siwelele FC Vs Durban City FC",
       "eventInfo": {
@@ -795,7 +724,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Peristeri BC Vs UCAM Murcia",
       "eventInfo": {
@@ -2784,6 +2713,86 @@
         },
         {
           "channel_name": "XTREME + FHD",
+          "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "L.R. Vicenza Vs Mantova",
+      "eventInfo": {
+        "teamA": "L.R. Vicenza",
+        "teamB": "Mantova",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2722/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2770/image",
+        "eventName": "Serie B",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "08/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX SOCCER+ HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "kid": "f8fdf8031d531408db74b2d53586a6c6",
+          "key": "a096cfe8d70581cbd649a0fb9e5c6c9f"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/vddddqq.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Aston Villa U19 Vs Paris Saint-Germain U19",
+      "eventInfo": {
+        "teamA": "Aston Villa U19",
+        "teamB": "Paris Saint-Germain U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/90122/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/90138/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+        "startTime": "08/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Manchester United U19 Vs RB Leipzig U19",
+      "eventInfo": {
+        "teamA": "Manchester United U19",
+        "teamB": "RB Leipzig U19",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/120848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/136294/image",
+        "eventName": "UEFA Youth League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+        "startTime": "08/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/vddddqqq.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "HD QUALITY ",
           "stream_url": ""
         }
       ]
