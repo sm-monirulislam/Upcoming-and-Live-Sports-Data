@@ -1,16 +1,16 @@
-name: Backup & Sports Playlist
+name: Sports Data & Playlist Update
 
 on:
   workflow_dispatch:
 
 jobs:
 
-  backup:
-    uses: ./.github/workflows/backup.yml
+  sports_data1:
+    uses: ./.github/workflows/sports_data1.yml
     secrets: inherit
 
   wait_2_minutes:
-    needs: backup
+    needs: sports_data1
     runs-on: ubuntu-latest
     steps:
       - name: Wait for 2 minutes
