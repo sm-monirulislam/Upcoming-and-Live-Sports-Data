@@ -2,75 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "04:31:16 AM 10-12-2026",
+  "last_update_time": "05:01:20 AM 10-12-2026",
   "total_matches": 87,
-  "live_match": 6,
+  "live_match": 23,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Saint Mary's Gaels Vs San Diego State Aztecs",
-      "eventInfo": {
-        "teamA": "Saint Mary's Gaels",
-        "teamB": "San Diego State Aztecs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/271165/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/271017/image",
-        "eventName": "NCAA Women's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
-        "startTime": "10/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Sam Houston State Bearkats Vs Denver Pioneers",
-      "eventInfo": {
-        "teamA": "Sam Houston State Bearkats",
-        "teamB": "Denver Pioneers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/41205/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86602/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "10/12/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "FC Barcelona HB Vs SC Magdeburg",
-      "eventInfo": {
-        "teamA": "FC Barcelona HB",
-        "teamB": "SC Magdeburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3974/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3982/image",
-        "eventName": "EHF Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/30/image/dark",
-        "startTime": "10/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Caze TV FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "kid": "1223d5105392cabf1bb9c2c1fdf6539a",
-          "key": "340b409f4b8f78a343e0363a7938df38"
-        }
-      ]
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -115,6 +50,48 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
+      "event_name": "Saint Mary's Gaels Vs San Diego State Aztecs",
+      "eventInfo": {
+        "teamA": "Saint Mary's Gaels",
+        "teamB": "San Diego State Aztecs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/271165/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/271017/image",
+        "eventName": "NCAA Women's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+        "startTime": "10/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Sam Houston State Bearkats Vs Denver Pioneers",
+      "eventInfo": {
+        "teamA": "Sam Houston State Bearkats",
+        "teamB": "Denver Pioneers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41205/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86602/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "10/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
       "event_name": "Rutgers Scarlet Knights Vs Michigan Wolverines",
       "eventInfo": {
         "teamA": "Rutgers Scarlet Knights",
@@ -134,7 +111,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "AEW COLLISION Vs AEW COLLISION",
       "eventInfo": {
@@ -168,7 +145,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New Jersey Devils Vs Detroit Red Wings",
       "eventInfo": {
@@ -209,7 +186,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Boston Fleet Vs Ottawa Charge",
       "eventInfo": {
@@ -239,7 +216,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Georgia Tech Yellow Jackets Vs Citadel Bulldogs",
       "eventInfo": {
@@ -260,7 +237,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -281,7 +258,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "East Carolina Pirates Vs Coastal Carolina Chanticleers",
       "eventInfo": {
@@ -302,7 +279,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -323,7 +300,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -344,7 +321,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -365,7 +342,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -386,7 +363,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -407,7 +384,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -428,7 +405,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -449,7 +426,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -470,7 +447,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -491,7 +468,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Notre Dame Fighting Irish Vs Connecticut Huskies",
       "eventInfo": {
@@ -512,7 +489,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Massachusetts Minutemen Vs Western Michigan Broncos",
       "eventInfo": {
@@ -533,7 +510,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Oklahoma Sooners Vs SIU Edwardsville Cougars",
       "eventInfo": {
@@ -1851,6 +1828,29 @@
         {
           "channel_name": "STREAM TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Handball",
+      "event_name": "FC Barcelona HB Vs SC Magdeburg",
+      "eventInfo": {
+        "teamA": "FC Barcelona HB",
+        "teamB": "SC Magdeburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3974/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3982/image",
+        "eventName": "EHF Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/30/image/dark",
+        "startTime": "10/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Caze TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "kid": "1223d5105392cabf1bb9c2c1fdf6539a",
+          "key": "340b409f4b8f78a343e0363a7938df38"
         }
       ]
     },
