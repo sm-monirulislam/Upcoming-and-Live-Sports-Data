@@ -2,8 +2,8 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "06:58:52 PM 12-12-2026",
-  "total_matches": 187,
+  "last_update_time": "07:29:45 PM 12-12-2026",
+  "total_matches": 184,
   "live_match": 19,
   "matches": [
     {
@@ -432,7 +432,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
         "startTime": "2026-12-12 08:00:00 PM"
       },
-      "streams": []
+      "streams": [
+        {
+          "channel_name": "Sport CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ]
     },
     {
       "status": "UPCOMING",
@@ -447,7 +454,16 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
         "startTime": "2026-12-12 08:00:00 PM"
       },
-      "streams": []
+      "streams": [
+        {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
+        },
+        {
+          "channel_name": "SONYLIV HIN - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262"
+        }
+      ]
     },
     {
       "status": "UPCOMING",
@@ -683,21 +699,6 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/39/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-12 09:00:00 PM"
-      },
-      "streams": []
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Kilmarnock Vs Dundee FC",
-      "eventInfo": {
-        "teamA": "Kilmarnock",
-        "teamB": "Dundee FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2347/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2357/image",
-        "eventName": "Scottish Premiership",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
         "startTime": "2026-12-12 09:00:00 PM"
       },
       "streams": []
@@ -2883,90 +2884,6 @@
         "startTime": "2026-12-24 08:00:00 PM"
       },
       "streams": []
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "Bangladesh W Vs Sri Lanka W",
-      "eventInfo": {
-        "teamA": "Bangladesh W",
-        "teamB": "Sri Lanka W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "ACC Women's U19 Asia Cup 2026",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "startTime": "2026-12-12 03:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd",
-          "kid": "caac544e858d2997b432c5e1d7c05bf6",
-          "key": "d1b486cad7e1c6297d92efc26fd3be64"
-        },
-        {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d"
-        },
-        {
-          "channel_name": "STARZPLAY - AQ",
-          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
-          "key": "03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "channel_name": "WILLOW- ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd",
-          "kid": "caac544e858d2997b432c5e1d7c05bf6",
-          "key": "d1b486cad7e1c6297d92efc26fd3be64"
-        },
-        {
-          "channel_name": "TEN CRICKET HD",
-          "stream_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "Melbourne Renegades Vs Perth Scorchers",
-      "eventInfo": {
-        "teamA": "Melbourne Renegades",
-        "teamB": "Perth Scorchers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-12 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "kid": "290e09c837da78d5cd961978d390515c",
-          "key": "b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "kid": "290e09c837da78d5cd961978d390515c",
-          "key": "b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "channel_name": "EUROSPORTS - AQ",
-          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "kid": "12ed56d780abcfebcd23aa27e4ac5015",
-          "key": "6784567890abcfebcd23aa27e4ac2814"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-        }
-      ]
     },
     {
       "status": "UPCOMING",
