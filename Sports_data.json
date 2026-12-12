@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "09:58:42 AM 12-12-2026",
-  "total_matches": 106,
-  "live_match": 7,
+  "last_update_time": "10:24:56 AM 12-12-2026",
+  "total_matches": 108,
+  "live_match": 8,
   "matches": [
     {
       "status": "LIVE",
@@ -182,21 +182,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Sports",
-      "event_name": "Pakistan vs Thailand - 11 Dec 2026",
-      "eventInfo": {
-        "teamA": "Pakistan vs Thailand - 11 Dec 2026",
-        "teamB": "Pakistan vs Thailand - 11 Dec 2026",
-        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "eventName": "Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "startTime": "10:20 AM BDT"
-      },
-      "streams": []
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "UAE Vs Nepal",
       "eventInfo": {
@@ -216,6 +201,10 @@
           "key": "38965d0cf54bef90049023ed6806f9d9"
         },
         {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797092422~acl=/*~id=31595338306964617455961978355672~hmac=7c59d4f9ad21a21f8ccec9a23a7e342aa4274f1fa6a95ff91c4624084fd76a22"
+        },
+        {
           "channel_name": "STARZPLAY - AQ",
           "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
           "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
@@ -229,9 +218,24 @@
         },
         {
           "channel_name": "TEN CRICKET HD",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8"
+          "stream_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8"
         }
       ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Sports",
+      "event_name": "Pakistan vs Thailand - 11 Dec 2026",
+      "eventInfo": {
+        "teamA": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamB": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "10:20 AM BDT"
+      },
+      "streams": []
     },
     {
       "status": "UPCOMING",
@@ -551,6 +555,21 @@
         "eventName": "Indian Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
         "startTime": "2026-12-12 08:00:00 PM"
+      },
+      "streams": []
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ettifaq Vs Al-Hazem",
+      "eventInfo": {
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Hazem",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "2026-12-12 08:25:00 PM"
       },
       "streams": []
     },
@@ -1284,6 +1303,21 @@
         "eventName": "Only Youth Test",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11325/image/dark",
         "startTime": "2026-12-13 10:30:00 AM"
+      },
+      "streams": []
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "India Vs Sri Lanka",
+      "eventInfo": {
+        "teamA": "India",
+        "teamB": "Sri Lanka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "One Day International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "startTime": "2026-12-13 02:30:00 PM"
       },
       "streams": []
     },
