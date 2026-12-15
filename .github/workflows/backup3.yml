@@ -38,7 +38,12 @@ jobs:
           rm -rf private_code
 
       - name: Run Sports Data Script
-        run: python sports_ap3.py > match_image/Sports_data3.json
+        run: python sports_ap3.py
+
+      - name: Verify JSON File
+        run: |
+          ls -lh match_image/Sports_data3.json
+          head -n 10 match_image/Sports_data3.json
 
       - name: Remove Python Script
         run: rm -f sports_ap3.py
@@ -56,7 +61,5 @@ jobs:
           fi
 
           git commit -m "Update Sports_data3.json ($(date -u '+%Y-%m-%d %H:%M UTC'))"
-
-          git pull --rebase origin main
-
-          git push origin main
+          git pull --rebase || true
+          git push
