@@ -2,32 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "02:32:38 PM 15-12-2026",
+  "last_update_time": "04:50:56 PM 15-12-2026",
   "total_matches": 32,
-  "live_match": 4,
+  "live_match": 3,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Sri Lanka Women Vs Australia Women",
-      "eventInfo": {
-        "teamA": "Sri Lanka Women",
-        "teamB": "Australia Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "eventName": "One Day International Women",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "startTime": "2026-12-15 10:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47"
-        }
-      ]
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -533,6 +511,28 @@
         {
           "channel_name": "SonyLiv",
           "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Sri Lanka Women Vs Australia Women",
+      "eventInfo": {
+        "teamA": "Sri Lanka Women",
+        "teamB": "Australia Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+        "eventName": "One Day International Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+        "startTime": "2026-12-18 10:30:58 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
         }
       ]
     },
