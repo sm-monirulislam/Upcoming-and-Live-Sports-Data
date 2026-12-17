@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "02:04:02 PM 17-12-2026",
+  "last_update_time": "02:34:15 PM 17-12-2026",
   "total_matches": 108,
-  "live_match": 6,
+  "live_match": 7,
   "matches": [
     {
       "status": "LIVE",
@@ -81,10 +81,34 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
+          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
+          "key": "c5a1780df7b3d726a7eb8f73cf8661d2"
+        },
+        {
           "channel_name": "FANCODE AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "kid": "0e47c9f3fc42508890477a3c08bdbefa",
           "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
+          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
+          "key": "c5a1780df7b3d726a7eb8f73cf8661d2"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/KKKK.m3u8"
         }
       ]
     },
@@ -143,44 +167,64 @@
     {
       "status": "LIVE",
       "Category": "Cricket",
-      "event_name": "Australia Vs New Zealand",
+      "event_name": "South Africa Vs England",
       "eventInfo": {
-        "teamA": "Australia",
-        "teamB": "New Zealand",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "eventName": "Trans-Tasman Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "startTime": "2026-12-17 06:30:53 AM"
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "eventName": "Basil D'Oliveira Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+        "startTime": "2026-12-17 02:00:00 PM"
       },
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
-          "kid": "f7d9238af20705fcead5886c3ff817ca",
-          "key": "b532be1d037318c83f4345f7fd977645"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd",
+          "kid": "7b374b1e00ad0c1c18751a5579346068",
+          "key": "effba77a422c3797ea7100f9de347f69"
         },
         {
           "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
         },
         {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
-          "kid": "f7d9238af20705fcead5886c3ff817ca",
-          "key": "b532be1d037318c83f4345f7fd977645"
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
         },
         {
           "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Hobart Hurricanes Vs Brisbane Heat",
+      "eventInfo": {
+        "teamA": "Hobart Hurricanes",
+        "teamB": "Brisbane Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "2026-12-17 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
+          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
+          "key": "c5a1780df7b3d726a7eb8f73cf8661d2"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
+          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
+          "key": "c5a1780df7b3d726a7eb8f73cf8661d2"
         },
         {
           "channel_name": "TEN SPORTS HD",
@@ -1650,52 +1694,6 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "South Africa Vs England",
-      "eventInfo": {
-        "teamA": "South Africa",
-        "teamB": "England",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "eventName": "Basil D'Oliveira Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-        "startTime": "2026-12-17 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd",
-          "kid": "7b374b1e00ad0c1c18751a5579346068",
-          "key": "effba77a422c3797ea7100f9de347f69"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Hobart Hurricanes Vs Brisbane Heat",
-      "eventInfo": {
-        "teamA": "Hobart Hurricanes",
-        "teamB": "Brisbane Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-17 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
       "event_name": "ILT T20 Vs ILT T20",
       "eventInfo": {
         "teamA": "ILT T20",
@@ -2136,6 +2134,58 @@
         {
           "channel_name": "SonyLiv",
           "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Australia Vs New Zealand",
+      "eventInfo": {
+        "teamA": "Australia",
+        "teamB": "New Zealand",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "eventName": "Trans-Tasman Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "startTime": "2026-12-18 06:30:03 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
+          "kid": "f7d9238af20705fcead5886c3ff817ca",
+          "key": "b532be1d037318c83f4345f7fd977645"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
+          "kid": "f7d9238af20705fcead5886c3ff817ca",
+          "key": "b532be1d037318c83f4345f7fd977645"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
         }
       ]
     },
