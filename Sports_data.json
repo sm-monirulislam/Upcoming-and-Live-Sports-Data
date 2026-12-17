@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "03:04:18 AM 18-12-2026",
+  "last_update_time": "03:34:54 AM 18-12-2026",
   "total_matches": 97,
-  "live_match": 48,
+  "live_match": 47,
   "matches": [
     {
       "status": "LIVE",
@@ -483,34 +483,6 @@
         {
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.59/hls/UDDDQ.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Leiria vs Porto",
-      "eventInfo": {
-        "teamA": "Leiria",
-        "teamB": "Porto",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3000/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
-        "eventName": "Taça de Portugal",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
-        "startTime": "2026-12-18 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
-          "kid": "27759a440e8ad821b800b3de00cd5851",
-          "key": "1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "channel_name": "beIN Español FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
-          "kid": "74cbe15488783fab07ff8c702fabafcd",
-          "key": "bb607803a49c2d6104f845e7886c971c"
         }
       ]
     },
@@ -2804,6 +2776,34 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd",
           "kid": "5686b04563fab4da9aca869a375ec72b",
           "key": "51db289bd0ae17d8fa9ca84eaceae3a8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Leiria vs Porto",
+      "eventInfo": {
+        "teamA": "Leiria",
+        "teamB": "Porto",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3000/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
+        "eventName": "Taça de Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
+        "startTime": "2026-12-18 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "kid": "27759a440e8ad821b800b3de00cd5851",
+          "key": "1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN Español FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c"
         }
       ]
     },
