@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "08:34:38 AM 19-12-2026",
+  "last_update_time": "09:04:32 AM 19-12-2026",
   "total_matches": 135,
-  "live_match": 16,
+  "live_match": 14,
   "matches": [
     {
       "status": "LIVE",
@@ -96,6 +96,28 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Wellington vs Auckland",
+      "eventInfo": {
+        "teamA": "Wellington",
+        "teamB": "Auckland",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/800224/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "2026-12-19 10:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Bucks vs Sun",
       "eventInfo": {
@@ -149,46 +171,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "kid": "d3250252765347a0c2603c6cb4869f8c",
           "key": "0c19319460da7e9ed816db46ce839b37"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Celtics vs Jazz",
-      "eventInfo": {
-        "teamA": "Celtics",
-        "teamB": "Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 1",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62891/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 3",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 4",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 5",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 6",
-          "stream_url": ""
         }
       ]
     },
@@ -283,42 +265,6 @@
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Nets vs Magic",
-      "eventInfo": {
-        "teamA": "Nets",
-        "teamB": "Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 1",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 3",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 4",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 5",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
       "event_name": "Pelicans vs King",
       "eventInfo": {
         "teamA": "Pelicans",
@@ -340,38 +286,6 @@
         },
         {
           "channel_name": "SERVER 3",
-          "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pistons vs Cavalier",
-      "eventInfo": {
-        "teamA": "Pistons",
-        "teamB": "Cavaliers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 1",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 3",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SERVER 4",
           "stream_url": ""
         }
       ]
@@ -526,7 +440,7 @@
         },
         {
           "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
           "channel_name": "TEN SPORTS HD",
@@ -876,28 +790,6 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Wellington vs Auckland",
-      "eventInfo": {
-        "teamA": "Wellington",
-        "teamB": "Auckland",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "2026-12-19 10:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b"
         }
       ]
     },
@@ -3213,6 +3105,46 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Celtics vs Jazz",
+      "eventInfo": {
+        "teamA": "Celtics",
+        "teamB": "Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62891/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 6",
+          "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
       "Category": "Other",
       "event_name": "DARTS PDC vs DARTS PDC",
       "eventInfo": {
@@ -3315,6 +3247,42 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Nets vs Magic",
+      "eventInfo": {
+        "teamA": "Nets",
+        "teamB": "Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
       "Category": "American football",
       "event_name": "NFL vs NFL",
       "eventInfo": {
@@ -3396,6 +3364,38 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
           "kid": "308006101c8fd0262c0f529319b9c127",
           "key": "37683aadc75b1450efa82d62c647984d"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pistons vs Cavalier",
+      "eventInfo": {
+        "teamA": "Pistons",
+        "teamB": "Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": ""
         }
       ]
     },
