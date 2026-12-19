@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "09:34:25 PM 19-12-2026",
+  "last_update_time": "10:04:33 PM 19-12-2026",
   "total_matches": 163,
-  "live_match": 42,
+  "live_match": 45,
   "matches": [
     {
       "status": "LIVE",
@@ -499,8 +499,28 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "beIN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "kid": "27759a440e8ad821b800b3de00cd5851",
+          "key": "1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN Español FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "kid": "27759a440e8ad821b800b3de00cd5851",
+          "key": "1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN SPANISH - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c"
         }
       ]
     },
@@ -735,6 +755,26 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Milan vs Como",
+      "eventInfo": {
+        "teamA": "Milan",
+        "teamB": "Como",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "2026-12-19 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Norwich vs Wolve",
       "eventInfo": {
         "teamA": "Norwich",
@@ -944,6 +984,26 @@
     },
     {
       "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Cortland Red Dragons vs Baldwin Wallace Yellow Jacket",
+      "eventInfo": {
+        "teamA": "Cortland Red Dragons",
+        "teamB": "Baldwin Wallace Yellow Jackets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/453766/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/453870/image",
+        "eventName": "NCAA Division III National Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
+        "startTime": "2026-12-19 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -976,43 +1036,21 @@
     },
     {
       "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "South Africa Vs England",
+      "Category": "American football",
+      "event_name": "Tennessee vs Iowa",
       "eventInfo": {
-        "teamA": "South Africa",
-        "teamB": "England",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "eventName": "Basil D'Oliveira Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-        "startTime": "2026-12-19 02:00:23 PM"
+        "teamA": "Tennessee",
+        "teamB": "Iowa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4328/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-19 11:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
-          "key": "cba9f5a1dd457da91282e9f117ed85eb"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
-          "key": "cba9f5a1dd457da91282e9f117ed85eb"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
         }
       ]
     },
@@ -1363,8 +1401,10 @@
       },
       "streams": [
         {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecitwvfxjf/out/v1/f54d9392fd4543b28aa60016e2b725aa/cenc.mpd",
+          "kid": "1bd76a1b3102d3f45ba63296a5cc2157",
+          "key": "feaec7b9cf25831bf65bdfe83d593b57"
         }
       ]
     },
@@ -1387,6 +1427,28 @@
           "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
           "kid": "a88617e904504ee291f49f0e60a51d49",
           "key": "17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Excelsior Vs AZ Alkmaar",
+      "eventInfo": {
+        "teamA": "Excelsior",
+        "teamB": "AZ Alkmaar",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+        "eventName": "VriendenLoterij Eredivisie",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "startTime": "2026-12-19 09:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA SPORTS - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
         }
       ]
     },
@@ -2126,26 +2188,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Milan vs Como",
-      "eventInfo": {
-        "teamA": "Milan",
-        "teamB": "Como",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "NEC vs ADO",
       "eventInfo": {
         "teamA": "NEC",
@@ -2407,26 +2449,6 @@
         "eventName": "NFL",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
         "startTime": "2026-12-20 07:20:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Cortland Red Dragons vs Baldwin Wallace Yellow Jacket",
-      "eventInfo": {
-        "teamA": "Cortland Red Dragons",
-        "teamB": "Baldwin Wallace Yellow Jackets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/453766/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/453870/image",
-        "eventName": "NCAA Division III National Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
       },
       "streams": [
         {
@@ -2808,26 +2830,6 @@
     {
       "status": "UPCOMING",
       "Category": "American football",
-      "event_name": "Tennessee vs Iowa",
-      "eventInfo": {
-        "teamA": "Tennessee",
-        "teamB": "Iowa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4328/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
       "event_name": "Texas vs Boise St",
       "eventInfo": {
         "teamA": "Texas",
@@ -3000,28 +3002,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
           "kid": "a49085f8da5e65af1efff0edac830b1f",
           "key": "4659bc58a85c062e3fe0c039a446fe47"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Excelsior Vs AZ Alkmaar",
-      "eventInfo": {
-        "teamA": "Excelsior",
-        "teamB": "AZ Alkmaar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-19 09:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "NOVA SPORTS - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "kid": "11223344556677889900112233445566",
-          "key": "4b80724d0ef86bcb2c21f7999d67739d"
         }
       ]
     },
@@ -3370,6 +3350,48 @@
         {
           "channel_name": "FANCODE - IN",
           "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO"
+        }
+      ]
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "South Africa Vs England",
+      "eventInfo": {
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "eventName": "Basil D'Oliveira Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+        "startTime": "2026-12-20 02:00:56 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
+          "key": "cba9f5a1dd457da91282e9f117ed85eb"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
+          "key": "cba9f5a1dd457da91282e9f117ed85eb"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
         }
       ]
     },
