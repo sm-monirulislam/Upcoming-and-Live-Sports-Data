@@ -2,10 +2,70 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "05:04:25 AM 20-12-2026",
+  "last_update_time": "05:34:31 AM 20-12-2026",
   "total_matches": 165,
-  "live_match": 10,
+  "live_match": 12,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "AUS vs NZ",
+      "eventInfo": {
+        "teamA": "AUS",
+        "teamB": "NZ",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "eventName": "Trans-Tasman Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "startTime": "2026-12-20 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "kid": "dd6b7c95942660017a3526f38b51bc37",
+          "key": "f7078d656d33eeecd320352259966ebc"
+        },
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "kid": "dd6b7c95942660017a3526f38b51bc37",
+          "key": "f7078d656d33eeecd320352259966ebc"
+        },
+        {
+          "channel_name": "TAPMAD FHD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "CRICBUZZ HD",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/55GGG.m3u8"
+        }
+      ]
+    },
     {
       "status": "LIVE",
       "Category": "American football",
@@ -135,6 +195,28 @@
     {
       "status": "LIVE",
       "Category": "American football",
+      "event_name": "Miami Hurricanes vs Texas Tech",
+      "eventInfo": {
+        "teamA": "Miami Hurricanes",
+        "teamB": "Texas Tech",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47357/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4357/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-20 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN 2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
       "event_name": "South Dakota State vs South Dakota",
       "eventInfo": {
         "teamA": "South Dakota State",
@@ -242,66 +324,6 @@
         "startTime": "10:20 AM BDT"
       },
       "streams": []
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "AUS vs NZ",
-      "eventInfo": {
-        "teamA": "AUS",
-        "teamB": "NZ",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "eventName": "Trans-Tasman Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "startTime": "2026-12-20 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "kid": "dd6b7c95942660017a3526f38b51bc37",
-          "key": "f7078d656d33eeecd320352259966ebc"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "kid": "dd6b7c95942660017a3526f38b51bc37",
-          "key": "f7078d656d33eeecd320352259966ebc"
-        },
-        {
-          "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "CRICBUZZ HD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/55GGG.m3u8"
-        }
-      ]
     },
     {
       "status": "UPCOMING",
@@ -1222,28 +1244,6 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Miami Hurricanes vs Texas Tech",
-      "eventInfo": {
-        "teamA": "Miami Hurricanes",
-        "teamB": "Texas Tech",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47357/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4357/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-20 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "kid": "85b277daf5aae05833fe43a68f587968",
-          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
         }
       ]
     },
