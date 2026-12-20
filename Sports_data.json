@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "10:34:47 PM 20-12-2026",
-  "total_matches": 142,
-  "live_match": 25,
+  "last_update_time": "11:04:43 PM 20-12-2026",
+  "total_matches": 141,
+  "live_match": 33,
   "matches": [
     {
       "status": "LIVE",
@@ -127,8 +127,16 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "PREMIER SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "kid": "1444f4235529f183f0a5a486befe9cdb",
+          "key": "e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "kid": "0b42be2664d7e811d04f3e504e0924c5",
+          "key": "ae24090123b8c72ac5404dc152847cb8"
         }
       ]
     },
@@ -168,9 +176,9 @@
       "streams": [
         {
           "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
-          "kid": "166fd8c83362f4a2913b27305f2891e5",
-          "key": "1563b4a77c145a7b5e386d76de6b4d1a"
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+          "key": "3e7d40c4b2ca331fe48bd65acae439d7"
         },
         {
           "channel_name": "FUBO SPORTS ALT",
@@ -189,12 +197,18 @@
           "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8"
         },
         {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi"
+          "channel_name": "FUBO XTRA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+          "kid": "166fd8c83362f4a2913b27305f2891e5",
+          "key": "1563b4a77c145a7b5e386d76de6b4d1a"
+        },
+        {
+          "channel_name": "PEACOCK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi"
         },
         {
           "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi"
         },
         {
           "channel_name": "SD SERVER",
@@ -285,30 +299,20 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Freiburg vs Stuttgart",
+      "event_name": "Estrela Amadora vs Marítimo",
       "eventInfo": {
-        "teamA": "Freiburg",
-        "teamB": "Stuttgart",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "teamA": "Estrela Amadora",
+        "teamB": "Marítimo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3035/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3007/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i7e169yryf/out/v1/28c33006c7f54a87ac193aaeb2a09664/cenc.mpd",
-          "kid": "c2596f01f2561c0c65baa128e0b8a0d5",
-          "key": "0d4fbd8f24ecf04cebcb2d193fb6f6b6"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63030/load-playlist-multi"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/RPPPAAAA.m3u8"
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
         }
       ]
     },
@@ -359,8 +363,54 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd",
+          "kid": "44807c3d2fe083c01b930f6c85657ddc",
+          "key": "be15c8eef0bc85fbb507f9740755920c"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "kid": "37711c29962ea285756da13d8abcc6e6",
+          "key": "5dcb88bce800bee473a6535671c9c6c0"
+        },
+        {
+          "channel_name": "DAZN ITALIA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd",
+          "kid": "11ff95ee0cbc2fd71b19cf89bf6c5b01",
+          "key": "5fd9cb0884e33a300023e68293e12876"
+        },
+        {
+          "channel_name": "CBS SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "kid": "d9623774ac5c8c351aafe97c5fe70267",
+          "key": "5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63054/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/L777AAAA.m3u8"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd",
+          "kid": "44807c3d2fe083c01b930f6c85657ddc",
+          "key": "be15c8eef0bc85fbb507f9740755920c"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "kid": "37711c29962ea285756da13d8abcc6e6",
+          "key": "5dcb88bce800bee473a6535671c9c6c0"
+        },
+        {
+          "channel_name": "DAZN ITALIA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd",
+          "kid": "11ff95ee0cbc2fd71b19cf89bf6c5b01",
+          "key": "5fd9cb0884e33a300023e68293e12876"
         }
       ]
     },
@@ -379,40 +429,10 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Man Utd vs Tottenham",
-      "eventInfo": {
-        "teamA": "Man Utd",
-        "teamB": "Tottenham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/301455/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/273547/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bl1wrssiwd/out/v1/15fd8a37840a412e8c333f8c6a41f7b5/cenc.mpd",
-          "kid": "f6b987f0dc89896f488c593b20e70e67",
-          "key": "5b11e253c0df0e4a8270a6bda65586ba"
-        },
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "kid": "d9623774ac5c8c351aafe97c5fe70267",
-          "key": "5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/RPPPAAAAA.m3u8"
+          "channel_name": "D SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "kid": "f836853d8eac19446ed9535f5fc568b1",
+          "key": "b3bc5ef00602b29abac7e482d3d9fbf3"
         }
       ]
     },
@@ -433,38 +453,6 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.50/hls/VYYYAAA.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Rangers vs Heart",
-      "eventInfo": {
-        "teamA": "Rangers",
-        "teamB": "Hearts",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-        "eventName": "Scottish Premiership",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c9nladgfvk/out/v1/cf68f506c0b64c0bb87752e34e0731d8/cenc.mpd",
-          "kid": "7e01f576f80e72908ebcbe068acfedb0",
-          "key": "6c724ad18cc8cf74e2e88cb0148cefa1"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "kid": "335dad778109954503dcbb21dc92015f",
-          "key": "24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/MRRRRAAAA.m3u8"
         }
       ]
     },
@@ -542,6 +530,66 @@
     },
     {
       "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Buccaneers vs Saint",
+      "eventInfo": {
+        "teamA": "Buccaneers",
+        "teamB": "Saints",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Commanders vs Falcon",
+      "eventInfo": {
+        "teamA": "Commanders",
+        "teamB": "Falcons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Giants vs Brown",
+      "eventInfo": {
+        "teamA": "Giants",
+        "teamB": "Browns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
       "Category": "Others",
       "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
       "eventInfo": {
@@ -574,23 +622,165 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "SC Freiburg Vs VfB Stuttgart",
+      "Category": "American football",
+      "event_name": "NFL vs NFL",
       "eventInfo": {
-        "teamA": "SC Freiburg",
-        "teamB": "VfB Stuttgart",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "teamA": "NFL",
+        "teamB": "NFL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
+        "eventName": "NFL REDZONE",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
+        "startTime": "2026-12-20 11:55:00 PM"
       },
       "streams": [
         {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i7e169yryf/out/v1/28c33006c7f54a87ac193aaeb2a09664/cenc.mpd",
-          "kid": "c2596f01f2561c0c65baa128e0b8a0d5",
-          "key": "0d4fbd8f24ecf04cebcb2d193fb6f6b6"
+          "channel_name": "RedZone - Week 14",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd",
+          "kid": "05e0b82c50a7f189adc88878bd0df59f",
+          "key": "4b4d454f8eb8b93092a91d600a65961e"
+        },
+        {
+          "channel_name": "RedZone FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+          "kid": "85f340146e46533b39d1415d90746352",
+          "key": "448aafcc613ddfd448f14d9275eda19b"
+        },
+        {
+          "channel_name": "SKY MIX FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+          "key": "a883237ef30932b731f71aa59a0805c0"
+        },
+        {
+          "channel_name": "SKY MIX FHD (2)",
+          "stream_url": "https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8"
+        },
+        {
+          "channel_name": "RedZone FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd",
+          "kid": "f60169a33f5c94aca22d7d93079bbfa1",
+          "key": "888e18968c39f6e3b7fcada59b87e857"
+        },
+        {
+          "channel_name": "NFL REDZONE HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61966/load-playlist"
+        },
+        {
+          "channel_name": "NFL REDZONE S2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61965/load-playlist"
+        },
+        {
+          "channel_name": "NFL REDZONE S3",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61967/load-playlist"
+        },
+        {
+          "channel_name": "NFL REDZONE S4",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61968/load-playlist"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/JOOOAAA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Packers vs Dolphin",
+      "eventInfo": {
+        "teamA": "Packers",
+        "teamB": "Dolphins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Panthers vs Bengal",
+      "eventInfo": {
+        "teamA": "Panthers",
+        "teamB": "Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Steelers vs Raven",
+      "eventInfo": {
+        "teamA": "Steelers",
+        "teamB": "Ravens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Texans vs Jaguar",
+      "eventInfo": {
+        "teamA": "Texans",
+        "teamB": "Jaguars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Titans vs Colt",
+      "eventInfo": {
+        "teamA": "Titans",
+        "teamB": "Colts",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-21 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
         }
       ]
     },
@@ -757,6 +947,66 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
           "kid": "4fce30c060b7b0464ab765e24fee5ecc",
           "key": "65d612238736eec3794c7e75a6fd362c"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "1. FC Union Berlin Vs TSG Hoffenheim",
+      "eventInfo": {
+        "teamA": "1. FC Union Berlin",
+        "teamB": "TSG Hoffenheim",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2547/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-20 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pprqqyvm7w/out/v1/4c6588c96eb04d15b089daa6efc16c15/cenc.mpd",
+          "kid": "ba6a968fc6aacd4f36a43bd41bfce64f",
+          "key": "b79e56529de9dc37bfbee88ca5537487"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Arsenal Vs Manchester United",
+      "eventInfo": {
+        "teamA": "Arsenal",
+        "teamB": "Manchester United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "2026-12-20 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+          "key": "3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "FUBO SPORTS - ALT",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "kid": "42f72c025dd53039244adc13b7e31dad",
+          "key": "a7bd941a19f6dd14f3004a623a6ad3a1"
+        },
+        {
+          "channel_name": "SKY SPORT PL - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "kid": "1106fb025da5b31657618344099c6c14",
+          "key": "788284538616a73b56214e90196a6e0f"
+        },
+        {
+          "channel_name": "SKY SPORTS EPL",
+          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme="
         }
       ]
     },
@@ -1122,26 +1372,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Estrela Amadora vs Marítimo",
-      "eventInfo": {
-        "teamA": "Estrela Amadora",
-        "teamB": "Marítimo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3007/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Macarthur vs Central Coast",
       "eventInfo": {
         "teamA": "Macarthur",
@@ -1253,26 +1483,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Buccaneers vs Saint",
-      "eventInfo": {
-        "teamA": "Buccaneers",
-        "teamB": "Saints",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Basketball",
       "event_name": "Bucks vs Warrior",
       "eventInfo": {
@@ -1373,26 +1583,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Commanders vs Falcon",
-      "eventInfo": {
-        "teamA": "Commanders",
-        "teamB": "Falcons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Motorsport",
       "event_name": "Formula 1 vs Formula 1",
       "eventInfo": {
@@ -1454,26 +1644,6 @@
           "stream_url": "https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd",
           "kid": "1118d83348830358060d408a72f56f29",
           "key": "648378946f2f70f43af47ff9bf3e329b"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Giants vs Brown",
-      "eventInfo": {
-        "teamA": "Giants",
-        "teamB": "Browns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
         }
       ]
     },
@@ -1615,70 +1785,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "NFL vs NFL",
-      "eventInfo": {
-        "teamA": "NFL",
-        "teamB": "NFL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-        "eventName": "NFL REDZONE",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-        "startTime": "2026-12-20 11:55:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "RedZone - Week 14",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd",
-          "kid": "05e0b82c50a7f189adc88878bd0df59f",
-          "key": "4b4d454f8eb8b93092a91d600a65961e"
-        },
-        {
-          "channel_name": "RedZone FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "kid": "85f340146e46533b39d1415d90746352",
-          "key": "448aafcc613ddfd448f14d9275eda19b"
-        },
-        {
-          "channel_name": "SKY MIX FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-          "key": "a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "channel_name": "SKY MIX FHD (2)",
-          "stream_url": "https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8"
-        },
-        {
-          "channel_name": "RedZone FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd",
-          "kid": "f60169a33f5c94aca22d7d93079bbfa1",
-          "key": "888e18968c39f6e3b7fcada59b87e857"
-        },
-        {
-          "channel_name": "NFL REDZONE HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61966/load-playlist"
-        },
-        {
-          "channel_name": "NFL REDZONE S2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61965/load-playlist"
-        },
-        {
-          "channel_name": "NFL REDZONE S3",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61967/load-playlist"
-        },
-        {
-          "channel_name": "NFL REDZONE S4",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61968/load-playlist"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/JOOOAAA.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "One Friday Fights vs One Friday Fight",
       "eventInfo": {
@@ -1696,46 +1802,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
           "kid": "308006101c8fd0262c0f529319b9c127",
           "key": "37683aadc75b1450efa82d62c647984d"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Packers vs Dolphin",
-      "eventInfo": {
-        "teamA": "Packers",
-        "teamB": "Dolphins",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Panthers vs Bengal",
-      "eventInfo": {
-        "teamA": "Panthers",
-        "teamB": "Bengals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
         }
       ]
     },
@@ -1862,66 +1928,6 @@
         {
           "channel_name": "HD",
           "stream_url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Steelers vs Raven",
-      "eventInfo": {
-        "teamA": "Steelers",
-        "teamB": "Ravens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Texans vs Jaguar",
-      "eventInfo": {
-        "teamA": "Texans",
-        "teamB": "Jaguars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Titans vs Colt",
-      "eventInfo": {
-        "teamA": "Titans",
-        "teamB": "Colts",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
         }
       ]
     },
@@ -2080,59 +2086,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
           "kid": "a49085f8da5e65af1efff0edac830b1f",
           "key": "4659bc58a85c062e3fe0c039a446fe47"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "1. FC Union Berlin Vs TSG Hoffenheim",
-      "eventInfo": {
-        "teamA": "1. FC Union Berlin",
-        "teamB": "TSG Hoffenheim",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2547/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
-      },
-      "streams": []
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Arsenal Vs Manchester United",
-      "eventInfo": {
-        "teamA": "Arsenal",
-        "teamB": "Manchester United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
-          "kid": "166fd8c83362f4a2913b27305f2891e5",
-          "key": "1563b4a77c145a7b5e386d76de6b4d1a"
-        },
-        {
-          "channel_name": "FUBO SPORTS - ALT",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-          "kid": "42f72c025dd53039244adc13b7e31dad",
-          "key": "a7bd941a19f6dd14f3004a623a6ad3a1"
-        },
-        {
-          "channel_name": "SKY SPORT PL - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "kid": "1106fb025da5b31657618344099c6c14",
-          "key": "788284538616a73b56214e90196a6e0f"
-        },
-        {
-          "channel_name": "SKY SPORTS EPL",
-          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme="
         }
       ]
     },
@@ -3227,6 +3180,36 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Freiburg vs Stuttgart",
+      "eventInfo": {
+        "teamA": "Freiburg",
+        "teamB": "Stuttgart",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-20 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i7e169yryf/out/v1/28c33006c7f54a87ac193aaeb2a09664/cenc.mpd",
+          "kid": "c2596f01f2561c0c65baa128e0b8a0d5",
+          "key": "0d4fbd8f24ecf04cebcb2d193fb6f6b6"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63030/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/RPPPAAAA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Gençlerbirliği vs Çorum",
       "eventInfo": {
         "teamA": "Gençlerbirliği",
@@ -3403,6 +3386,38 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Man Utd vs Tottenham",
+      "eventInfo": {
+        "teamA": "Man Utd",
+        "teamB": "Tottenham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/301455/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/273547/image",
+        "eventName": "Women's Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "startTime": "2026-12-20 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bl1wrssiwd/out/v1/15fd8a37840a412e8c333f8c6a41f7b5/cenc.mpd",
+          "kid": "f6b987f0dc89896f488c593b20e70e67",
+          "key": "5b11e253c0df0e4a8270a6bda65586ba"
+        },
+        {
+          "channel_name": "CBS SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "kid": "d9623774ac5c8c351aafe97c5fe70267",
+          "key": "5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/RPPPAAAAA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "NEC vs ADO",
       "eventInfo": {
         "teamA": "NEC",
@@ -3437,6 +3452,38 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Rangers vs Heart",
+      "eventInfo": {
+        "teamA": "Rangers",
+        "teamB": "Hearts",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
+        "eventName": "Scottish Premiership",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "startTime": "2026-12-20 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c9nladgfvk/out/v1/cf68f506c0b64c0bb87752e34e0731d8/cenc.mpd",
+          "kid": "7e01f576f80e72908ebcbe068acfedb0",
+          "key": "6c724ad18cc8cf74e2e88cb0148cefa1"
+        },
+        {
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "kid": "335dad778109954503dcbb21dc92015f",
+          "key": "24bfd75d436cbf73168a2a2dccd40281"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/MRRRRAAAA.m3u8"
         }
       ]
     },
