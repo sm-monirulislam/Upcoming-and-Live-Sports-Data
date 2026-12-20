@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "05:04:47 PM 20-12-2026",
-  "total_matches": 154,
-  "live_match": 15,
+  "last_update_time": "05:34:40 PM 20-12-2026",
+  "total_matches": 153,
+  "live_match": 18,
   "matches": [
     {
       "status": "LIVE",
@@ -165,8 +165,10 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "kid": "335dad778109954503dcbb21dc92015f",
+          "key": "24bfd75d436cbf73168a2a2dccd40281"
         }
       ]
     },
@@ -193,6 +195,26 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Darmstadt vs Fürth",
+      "eventInfo": {
+        "teamA": "Darmstadt",
+        "teamB": "Fürth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2576/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "2026-12-20 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Fiorentina vs Bologna",
       "eventInfo": {
         "teamA": "Fiorentina",
@@ -205,14 +227,66 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/udoa09zxq1/out/v1/ac56a9ebb40e4b918e8f5fd06add686e/cenc.mpd",
+          "kid": "fb54afce2687321a0cffce117f6875aa",
+          "key": "0339cf127f1c641e8e443ce8a6166bc9"
         },
         {
-          "channel_name": "beIN ENGLISH - AQ",
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hu9gzlqs5c/out/v1/538f800302b74e4ba240eeddfde37b02/cenc.mpd",
+          "kid": "b6a51c0eb8d232c389e0d0203a6e824e",
+          "key": "160845f30a0ec9a22783af4c29a23bd5"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+          "key": "3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "beIN ENGLISH FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "kid": "7995c724a13748ed970840a8ab5bb9b3",
           "key": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "DAZN ITALIA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ai3ht1lqur/out/v1/486fac5f44c540d0abe26d71687186e4/cenc.mpd",
+          "kid": "757f057521f8d57618901e9a0fc6b690",
+          "key": "be84795f84f644fea42b8e73129c73b2"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63020/load-playlist-multi"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAAA.m3u8"
+        },
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/udoa09zxq1/out/v1/ac56a9ebb40e4b918e8f5fd06add686e/cenc.mpd",
+          "kid": "fb54afce2687321a0cffce117f6875aa",
+          "key": "0339cf127f1c641e8e443ce8a6166bc9"
+        },
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hu9gzlqs5c/out/v1/538f800302b74e4ba240eeddfde37b02/cenc.mpd",
+          "kid": "b6a51c0eb8d232c389e0d0203a6e824e",
+          "key": "160845f30a0ec9a22783af4c29a23bd5"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+          "key": "3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "DAZN ITALIA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ai3ht1lqur/out/v1/486fac5f44c540d0abe26d71687186e4/cenc.mpd",
+          "kid": "757f057521f8d57618901e9a0fc6b690",
+          "key": "be84795f84f644fea42b8e73129c73b2"
         }
       ]
     },
@@ -239,6 +313,46 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Hannover vs Kaiserslautern",
+      "eventInfo": {
+        "teamA": "Hannover",
+        "teamB": "Kaiserslautern",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2541/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "2026-12-20 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Heidenheim vs Braunschweig",
+      "eventInfo": {
+        "teamA": "Heidenheim",
+        "teamB": "Braunschweig",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5885/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "2026-12-20 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "ISL vs ISL",
       "eventInfo": {
         "teamA": "ISL",
@@ -252,15 +366,11 @@
       "streams": [
         {
           "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8"
+          "stream_url": "https://dai.google.com/linear/hls/event/HbYHMQi6RayDq1OFZ_-O-Q/master.m3u8"
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/VEEEQQQQ.m3u8"
+          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8"
         }
       ]
     },
@@ -299,8 +409,8 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/QNNNAAQQQQQAA.m3u8"
         }
       ]
     },
@@ -385,46 +495,6 @@
     {
       "status": "LIVE",
       "Category": "Cricket",
-      "event_name": "Perth Scorchers Vs Hobart Hurricanes",
-      "eventInfo": {
-        "teamA": "Perth Scorchers",
-        "teamB": "Hobart Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-20 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd",
-          "kid": "04d6eb6c9963894493d4ff6d8b00a063",
-          "key": "2fdb5b59d9d6d8da10923494b12b7146"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd",
-          "kid": "04d6eb6c9963894493d4ff6d8b00a063",
-          "key": "2fdb5b59d9d6d8da10923494b12b7146"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
       "event_name": "Asia Cup Vs Asia Cup",
       "eventInfo": {
         "teamA": "Asia Cup",
@@ -467,6 +537,21 @@
           "stream_url": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8"
         }
       ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "NEC Nijmegen Vs ADO Den Haag",
+      "eventInfo": {
+        "teamA": "NEC Nijmegen",
+        "teamB": "ADO Den Haag",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
+        "eventName": "VriendenLoterij Eredivisie",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "startTime": "2026-12-20 05:15:00 PM"
+      },
+      "streams": []
     },
     {
       "status": "LIVE",
@@ -972,26 +1057,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Darmstadt vs Fürth",
-      "eventInfo": {
-        "teamA": "Darmstadt",
-        "teamB": "Fürth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2576/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Deportivo vs Real Madrid",
       "eventInfo": {
         "teamA": "Deportivo",
@@ -1146,46 +1211,6 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Hannover vs Kaiserslautern",
-      "eventInfo": {
-        "teamA": "Hannover",
-        "teamB": "Kaiserslautern",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2541/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Heidenheim vs Braunschweig",
-      "eventInfo": {
-        "teamA": "Heidenheim",
-        "teamB": "Braunschweig",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5885/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8"
         }
       ]
     },
@@ -2472,21 +2497,6 @@
           "key": "4659bc58a85c062e3fe0c039a446fe47"
         }
       ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "NEC Nijmegen Vs ADO Den Haag",
-      "eventInfo": {
-        "teamA": "NEC Nijmegen",
-        "teamB": "ADO Den Haag",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 05:15:00 PM"
-      },
-      "streams": []
     },
     {
       "status": "UPCOMING",
