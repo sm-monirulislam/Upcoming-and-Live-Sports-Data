@@ -2,10 +2,32 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "02:34:32 AM 21-12-2026",
+  "last_update_time": "03:04:49 AM 21-12-2026",
   "total_matches": 140,
-  "live_match": 38,
+  "live_match": 37,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "NZ-W vs BAN-W",
+      "eventInfo": {
+        "teamA": "NZ-W",
+        "teamB": "BAN-W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+        "eventName": "One Day International Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+        "startTime": "2026-12-21 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+          "key": "643e5474d9edd87c7d9091c8c97994ca"
+        }
+      ]
+    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -264,42 +286,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Schalke vs M'gladbach",
-      "eventInfo": {
-        "teamA": "Schalke",
-        "teamB": "M'gladbach",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2530/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-21 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd",
-          "kid": "75126d45280348ca5f3bbc04df19f8af",
-          "key": "be9d906311919f9d806ccecb76309903"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "kid": "335dad778109954503dcbb21dc92015f",
-          "key": "24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/I666QQQQQAA.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
       "Category": "American football",
       "event_name": "Buccaneers vs Saint",
       "eventInfo": {
@@ -351,8 +337,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "NBA LIVE",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
         }
       ]
     },
@@ -483,8 +473,12 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "NBA LIVE",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
         }
       ]
     },
@@ -677,6 +671,10 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
           "kid": "14eeabf30c14b7fbf3008c03099ce011",
           "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63093/load-playlist.m3u8"
         }
       ]
     },
@@ -699,6 +697,14 @@
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
           "kid": "9009b7189e3e68cc09d17811f2beb55a",
           "key": "dd3f96a94c909da48ff40c92aabf8cf3"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63095/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63096/load-playlist.m3u8"
         }
       ]
     },
@@ -721,6 +727,14 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
           "kid": "abc5b2883121012850ebda05b528c5ec",
           "key": "e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "NBA LIVE",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.52/hls/UCCCaa.m3u8"
         }
       ]
     },
@@ -1017,34 +1031,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd",
           "kid": "9e3e56861728ad491720d7fac115c8cb",
           "key": "c8917a5f5dac35296b92307c00906e91"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "FC Schalke 04 Vs Borussia M'gladbach",
-      "eventInfo": {
-        "teamA": "FC Schalke 04",
-        "teamB": "Borussia M'gladbach",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2530/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-21 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd",
-          "kid": "75126d45280348ca5f3bbc04df19f8af",
-          "key": "be9d906311919f9d806ccecb76309903"
-        },
-        {
-          "channel_name": "beIN ENGLISH - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "kid": "335dad778109954503dcbb21dc92015f",
-          "key": "24bfd75d436cbf73168a2a2dccd40281"
         }
       ]
     },
@@ -1394,28 +1380,6 @@
         {
           "channel_name": "WILLOW HD",
           "stream_url": ""
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "NZ-W vs BAN-W",
-      "eventInfo": {
-        "teamA": "NZ-W",
-        "teamB": "BAN-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "eventName": "One Day International Women",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "startTime": "2026-12-21 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca"
         }
       ]
     },
@@ -2105,7 +2069,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
         "startTime": "2026-12-21 03:25:00 AM"
       },
-      "streams": []
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        }
+      ]
     },
     {
       "status": "UPCOMING",
@@ -2120,7 +2091,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
         "startTime": "2026-12-21 03:25:00 AM"
       },
-      "streams": []
+      "streams": [
+        {
+          "channel_name": "SporTV BR - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "kid": "9009b7189e3e68cc09d17811f2beb55a",
+          "key": "dd3f96a94c909da48ff40c92aabf8cf3"
+        }
+      ]
     },
     {
       "status": "UPCOMING",
@@ -3875,6 +3853,42 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Schalke vs M'gladbach",
+      "eventInfo": {
+        "teamA": "Schalke",
+        "teamB": "M'gladbach",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2530/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-21 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd",
+          "kid": "75126d45280348ca5f3bbc04df19f8af",
+          "key": "be9d906311919f9d806ccecb76309903"
+        },
+        {
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "kid": "335dad778109954503dcbb21dc92015f",
+          "key": "24bfd75d436cbf73168a2a2dccd40281"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/I666QQQQQAA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Sporting vs Legané",
       "eventInfo": {
         "teamA": "Sporting",
@@ -4251,6 +4265,34 @@
         {
           "channel_name": "TNA LIVE HD",
           "stream_url": "https://word.onnext.site/dailymotion/live/playlist/54.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "FC Schalke 04 Vs Borussia M'gladbach",
+      "eventInfo": {
+        "teamA": "FC Schalke 04",
+        "teamB": "Borussia M'gladbach",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2530/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-21 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd",
+          "kid": "75126d45280348ca5f3bbc04df19f8af",
+          "key": "be9d906311919f9d806ccecb76309903"
+        },
+        {
+          "channel_name": "beIN ENGLISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "kid": "335dad778109954503dcbb21dc92015f",
+          "key": "24bfd75d436cbf73168a2a2dccd40281"
         }
       ]
     }
