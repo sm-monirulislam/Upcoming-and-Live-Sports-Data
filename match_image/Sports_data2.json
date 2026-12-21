@@ -2,10 +2,32 @@
     "name": "Live and Upcoming Sports Data",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "07:24:38 PM 21-12-2026",
+    "last_update_time": "08:06:43 PM 21-12-2026",
     "total_matches": 43,
-    "live_match": 2,
+    "live_match": 3,
     "matches": [
+        {
+            "status": "LIVE",
+            "Category": "Football",
+            "event_name": "Al-Riyadh vs Al-Hilal",
+            "eventInfo": {
+                "teamA": "Al-Riyadh",
+                "teamB": "Al-Hilal",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+                "eventName": "Saudi Pro League",
+                "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+                "startTime": "2026-12-21 08:45:00 PM"
+            },
+            "streams": [
+                {
+                    "channel_name": "SD SERVER",
+                    "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8",
+                    "kid": "",
+                    "key": ""
+                }
+            ]
+        },
         {
             "status": "LIVE",
             "Category": "Football",
@@ -22,25 +44,19 @@
             "streams": [
                 {
                     "channel_name": "SonyLiv (ENG)",
-                    "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8",
+                    "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8",
                     "kid": "",
                     "key": ""
                 },
                 {
                     "channel_name": "SonyLiv (HIN)",
-                    "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8",
-                    "kid": "",
-                    "key": ""
-                },
-                {
-                    "channel_name": "SonyLiv (MAL)",
-                    "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8",
+                    "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8",
                     "kid": "",
                     "key": ""
                 },
                 {
                     "channel_name": "SD SERVER",
-                    "stream_url": "http://193.47.62.50/hls/YFFFAAAQQQA.m3u8",
+                    "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8",
                     "kid": "",
                     "key": ""
                 }
@@ -402,28 +418,6 @@
                 "eventName": "Saudi Pro League",
                 "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
                 "startTime": "2026-12-21 11:00:00 PM"
-            },
-            "streams": [
-                {
-                    "channel_name": "Link 1",
-                    "stream_url": "https://no.link",
-                    "kid": "",
-                    "key": ""
-                }
-            ]
-        },
-        {
-            "status": "UPCOMING",
-            "Category": "Football",
-            "event_name": "Al-Riyadh vs Al-Hilal",
-            "eventInfo": {
-                "teamA": "Al-Riyadh",
-                "teamB": "Al-Hilal",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-                "eventName": "Saudi Pro League",
-                "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-                "startTime": "2026-12-21 08:45:00 PM"
             },
             "streams": [
                 {
