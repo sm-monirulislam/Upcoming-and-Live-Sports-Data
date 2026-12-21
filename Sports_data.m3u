@@ -3,8 +3,8 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-21 08:12:14 PM (BD Time)
-#  Live Channels Count: 31
+#  Last Updated: 2026-12-21 08:37:48 PM (BD Time)
+#  Live Channels Count: 32
 #=================================
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="Cricket", New Zealand Women Vs Bangladesh Women - TNT3UK SPORTS FHD
@@ -112,10 +112,19 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 http://193.47.62.59/hls/BEEEAAA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/East%20Bengal%20FC%20Vs%20NorthEast%20United%20FC.jpg" group-title="Football", East Bengal FC Vs NorthEast United FC - SERVER+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mumbai%20City%20FC%20Vs%20Inter%20Kashi%20FC.jpg" group-title="Football", Mumbai City FC Vs Inter Kashi FC - SERVER+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/East%20Bengal%20FC%20Vs%20NorthEast%20United%20FC.jpg" group-title="Football", East Bengal FC Vs NorthEast United FC - SonyLiv (ENG)
+#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/East%20Bengal%20FC%20Vs%20NorthEast%20United%20FC.jpg" group-title="Football", East Bengal FC Vs NorthEast United FC - SonyLiv (HIN)
+#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Riyadh%20Vs%20Al-Hilal.jpg" group-title="Football", Al-Riyadh Vs Al-Hilal - FOX2 SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
