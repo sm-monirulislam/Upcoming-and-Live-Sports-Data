@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "08:09:21 PM 21-12-2026",
-  "total_matches": 148,
-  "live_match": 9,
+  "last_update_time": "08:34:58 PM 21-12-2026",
+  "total_matches": 147,
+  "live_match": 8,
   "matches": [
     {
       "status": "LIVE",
@@ -227,27 +227,21 @@
       "streams": [
         {
           "channel_name": "SERVER+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Mumbai City FC Vs Inter Kashi FC",
-      "eventInfo": {
-        "teamA": "Mumbai City FC",
-        "teamB": "Inter Kashi FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-        "eventName": "Indian Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "21/12/2026 08:00:00 PM"
-      },
-      "streams": [
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
         {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8",
+          "referer": "https://www.sonyliv.com/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8",
+          "referer": "https://www.sonyliv.com/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
         }
       ]
     },
