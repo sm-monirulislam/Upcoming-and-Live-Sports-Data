@@ -1,4 +1,4 @@
-name: Update Sports Data Third By SM
+name: Update Sports Data Second By SM
 
 on:
   workflow_dispatch:
@@ -34,26 +34,26 @@ jobs:
           GH_PAT: ${{ secrets.GH_PAT }}
         run: |
           git clone https://x-access-token:${GH_PAT}@github.com/sm-monirulislam/${REPO_NAME}.git private_code
-          cp private_code/App/sports_ap3.py .
+          cp private_code/App/sports_ap2.py .
           rm -rf private_code
 
       - name: Run Sports Data Script
-        run: python sports_ap3.py
+        run: python sports_ap2.py
 
       - name: Verify JSON File
         run: |
-          ls -lh match_image/Sports_data3.json
-          head -n 10 match_image/Sports_data3.json
+          ls -lh match_image/Sports_data2.json
+          head -n 10 match_image/Sports_data2.json
 
       - name: Remove Python Script
-        run: rm -f sports_ap3.py
+        run: rm -f sports_ap2.py
 
       - name: Commit and Push
         run: |
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          git add match_image/Sports_data3.json
+          git add match_image/Sports_data2.json
 
           if git diff --staged --quiet; then
             echo "No changes to commit."
