@@ -1,4 +1,4 @@
-name: Update Sports Data Second By SM
+name: Sports Data Second By SM
 
 on:
   workflow_dispatch:
@@ -60,6 +60,6 @@ jobs:
             exit 0
           fi
 
-          git commit -m "Update Sports_data3.json ($(date -u '+%Y-%m-%d %H:%M UTC'))"
-          git pull --rebase || true
-          git push
+          git commit -m "Update Sports_data2.json ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+          git pull --rebase origin main
+          git push origin main
