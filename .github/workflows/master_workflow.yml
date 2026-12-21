@@ -1,17 +1,19 @@
-name: Sports Data & Playlist Update
+name: Sports Master Cron BY SM
 
 on:
   workflow_dispatch:
 
-jobs:
+permissions:
+  contents: write
 
+jobs:
   sports_data1:
-    uses: ./.github/workflows/backup.yml
+    uses: ./.github/workflows/sports_data1.yml
     secrets: inherit
 
   sports_data2:
     needs: sports_data1
-    uses: ./.github/workflows/backup3.yml
+    uses: ./.github/workflows/sports_data2.yml
     secrets: inherit
 
   wait_2_minutes_1:
