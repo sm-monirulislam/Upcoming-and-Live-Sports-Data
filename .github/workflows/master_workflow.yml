@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   sports_data1:
-    uses: ./.github/workflows/sports_data1.yml
+    uses: ./.github/workflows/backup_sm.yml
     secrets: inherit
 
   sports_data2:
