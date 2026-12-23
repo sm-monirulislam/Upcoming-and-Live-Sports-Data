@@ -8,16 +8,11 @@ permissions:
 
 jobs:
   sports_data1:
-    uses: ./.github/workflows/backup_sm.yml
-    secrets: inherit
-
-  sports_data2:
-    needs: sports_data1
-    uses: ./.github/workflows/sports_data2.yml
+    uses: ./.github/workflows/sports_data3.yml
     secrets: inherit
 
   wait_2_minutes_1:
-    needs: sports_data2
+    needs: sports_data1
     runs-on: ubuntu-latest
     steps:
       - name: Wait for 2 minutes
