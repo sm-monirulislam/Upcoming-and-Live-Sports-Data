@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "04:34:07 PM 23-12-2026",
-  "total_matches": 93,
-  "live_match": 3,
+  "last_update_time": "05:04:19 PM 23-12-2026",
+  "total_matches": 96,
+  "live_match": 5,
   "matches": [
     {
       "status": "LIVE",
@@ -127,6 +127,54 @@
       ]
     },
     {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Nagasaki Velca vs Fubon Braves",
+      "eventInfo": {
+        "teamA": "Nagasaki Velca",
+        "teamB": "Fubon Braves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/405014/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/266680/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "2026-12-23 04:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "kid": "335dad778109954503dcbb21dc92015f",
+          "key": "24bfd75d436cbf73168a2a2dccd40281"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=96768bcc462b1914a62fead24c7478b1&wsABSTime=1798056477"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Khasin Khuleguud vs Alvark Tokyo",
+      "eventInfo": {
+        "teamA": "Khasin Khuleguud",
+        "teamB": "Alvark Tokyo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1077216/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/123560/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "2026-12-23 05:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "kid": "0b42be2664d7e811d04f3e504e0924c5",
+          "key": "ae24090123b8c72ac5404dc152847cb8"
+        }
+      ]
+    },
+    {
       "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Sivasspor vs Samsunspor",
@@ -145,6 +193,26 @@
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
           "kid": "0ad4080cdff8c60b1233b22087f0b340",
           "key": "285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ]
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Hong Kong Eastern Long Lions vs Ryukyu Golden Kings",
+      "eventInfo": {
+        "teamA": "Hong Kong Eastern Long Lions",
+        "teamB": "Ryukyu Golden Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "2026-12-23 06:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ]
     },
