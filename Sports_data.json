@@ -2,30 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "08:04:05 AM 24-12-2026",
+  "last_update_time": "08:34:16 AM 24-12-2026",
   "total_matches": 91,
-  "live_match": 16,
+  "live_match": 17,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Air Force Falcons vs UTSA Roadrunners",
-      "eventInfo": {
-        "teamA": "Air Force Falcons",
-        "teamB": "UTSA Roadrunners",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4334/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-24 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ]
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -461,7 +441,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Los Angeles Lakers vs Denver Nuggets",
       "eventInfo": {
@@ -489,7 +469,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Sacramento Kings vs Dallas Mavericks",
       "eventInfo": {
@@ -2713,6 +2693,26 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
           "kid": "d6b2a631aa11e559d6afff25aceb1a92",
           "key": "46850a955085e407041827e8fa127f20"
+        }
+      ]
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Air Force Falcons vs UTSA Roadrunners",
+      "eventInfo": {
+        "teamA": "Air Force Falcons",
+        "teamB": "UTSA Roadrunners",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4334/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-24 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ]
     }
