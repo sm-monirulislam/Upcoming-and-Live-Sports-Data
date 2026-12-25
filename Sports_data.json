@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "12:34:07 AM 26-12-2026",
+  "last_update_time": "01:04:07 AM 26-12-2026",
   "total_matches": 80,
-  "live_match": 1,
+  "live_match": 2,
   "matches": [
     {
       "status": "LIVE",
@@ -20,6 +20,12 @@
         "startTime": "2026-12-26 12:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "NETFLIX - AQ [Multi-Audio]",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s8igg3pjuy/out/v1/e01f2f486b7449dfa71dc88fc11aef92/cenc.mpd",
+          "kid": "46660163452187025df2db9c03034c22",
+          "key": "4c7f3b53524c3822792ff50cf0a5f926"
+        },
         {
           "channel_name": "TSN SPORTS AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
@@ -65,13 +71,17 @@
           "stream_url": ""
         },
         {
-          "channel_name": "NETFLIX - HQ",
+          "channel_name": "NETFLIX TV HD",
           "stream_url": ""
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/L000.m3u8"
         }
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Boston Celtics vs Miami Heat",
       "eventInfo": {
