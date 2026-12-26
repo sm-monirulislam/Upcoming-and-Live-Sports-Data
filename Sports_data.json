@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "02:04:01 PM 26-12-2026",
-  "total_matches": 82,
-  "live_match": 6,
+  "last_update_time": "02:33:59 PM 26-12-2026",
+  "total_matches": 83,
+  "live_match": 8,
   "matches": [
     {
       "status": "LIVE",
@@ -152,6 +152,28 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Hong Kong Eastern Long Lions vs Taoyuan Pilots",
+      "eventInfo": {
+        "teamA": "Hong Kong Eastern Long Lions",
+        "teamB": "Taoyuan Pilots",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/411504/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "2026-12-26 02:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "kid": "335dad778109954503dcbb21dc92015f",
+          "key": "24bfd75d436cbf73168a2a2dccd40281"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Rahmatganj MFS vs Fortis FC",
       "eventInfo": {
@@ -211,7 +233,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Western Sydney Wanderers vs Newcastle Jets",
       "eventInfo": {
@@ -1350,7 +1372,7 @@
         },
         {
           "channel_name": "SD STREAM BK",
-          "stream_url": "http://193.47.62.41/hls/FRFRFR.m3u8"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ]
     },
@@ -2570,7 +2592,7 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-47bf9aaf0e9fd3ae271e.m3u8?cdn=1"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
