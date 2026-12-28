@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "08:04:03 PM 28-12-2026",
+  "last_update_time": "08:34:02 PM 28-12-2026",
   "total_matches": 86,
-  "live_match": 1,
+  "live_match": 3,
   "matches": [
     {
       "status": "LIVE",
@@ -20,6 +20,18 @@
         "startTime": "2026-12-28 06:45:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "DAZN EN AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zdmcwzr1bf/out/v1/e46d0a72f99b48dea36740bf59daf69d/cenc.mpd",
+          "kid": "97ac4ae5ae2c95cf429cb1a9079d8182",
+          "key": "01660c78436d3f312b5135d4d047797b"
+        },
+        {
+          "channel_name": "DAZN DE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/lhksnspzul/out/v1/213c7cc9859f47d186a38ad6dc59c719/cenc.mpd",
+          "kid": "8e7d6fd192ce0722e0633a960312f42d",
+          "key": "3d157d6d265be87d0b1b2869c9f10bfb"
+        },
         {
           "channel_name": "SPORT 1 DE AQ",
           "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
@@ -47,7 +59,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Arab Contractors FC vs Abu Qir Fertilizers SC",
       "eventInfo": {
@@ -67,7 +79,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "El Gouna FC vs Ghazl El Mahalla FC",
       "eventInfo": {
