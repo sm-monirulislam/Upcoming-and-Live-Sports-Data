@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "12:44:10 AM 31-12-2026",
-  "total_matches": 45,
-  "live_match": 8,
+  "last_update_time": "01:03:56 AM 31-12-2026",
+  "total_matches": 44,
+  "live_match": 11,
   "matches": [
     {
       "status": "LIVE",
@@ -97,6 +97,26 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Dundee Utd vs Celtic",
+      "eventInfo": {
+        "teamA": "Dundee Utd",
+        "teamB": "Celtic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2349/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
+        "eventName": "Scottish Premiership",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "startTime": "2026-12-31 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Fulham vs Arsenal",
       "eventInfo": {
         "teamA": "Fulham",
@@ -156,6 +176,26 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Rangers vs Dundee",
+      "eventInfo": {
+        "teamA": "Rangers",
+        "teamB": "Dundee",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2357/image",
+        "eventName": "Scottish Premiership",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+        "startTime": "2026-12-31 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Auburn vs Louisville",
       "eventInfo": {
@@ -205,6 +245,26 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.59/hls/UUUU.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Kentucky vs Penn State",
+      "eventInfo": {
+        "teamA": "Kentucky",
+        "teamB": "Penn State",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47363/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4286/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-31 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
         }
       ]
     },
@@ -279,12 +339,36 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "D3 T20 vs D3 T20",
+      "eventInfo": {
+        "teamA": "D3 T20",
+        "teamB": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "eventName": "D3 T20 Trophy",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "startTime": "2026-12-31 12:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS SD",
+          "stream_url": "http://80.97.161.64/r/d3/master.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "IND vs ZIM",
       "eventInfo": {
         "teamA": "IND",
         "teamB": "ZIM",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "ok",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187745/image",
         "eventName": "One Day International",
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
         "startTime": "2027-01-03 02:30:00 PM"
@@ -361,8 +445,38 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
+          "key": "e9f52066542deab0ed9c5fa3a94d1bc9"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
+          "key": "e9f52066542deab0ed9c5fa3a94d1bc9"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "EUROSPORT HD",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/55666.m3u8"
         }
       ]
     },
@@ -398,26 +512,6 @@
         "eventName": "A-League Men",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
         "startTime": "2026-12-31 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Dundee Utd vs Celtic",
-      "eventInfo": {
-        "teamA": "Dundee Utd",
-        "teamB": "Celtic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2349/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
-        "eventName": "Scottish Premiership",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "2026-12-31 01:45:00 AM"
       },
       "streams": [
         {
@@ -500,26 +594,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Rangers vs Dundee",
-      "eventInfo": {
-        "teamA": "Rangers",
-        "teamB": "Dundee",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2357/image",
-        "eventName": "Scottish Premiership",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "2026-12-31 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "AEW vs AEW",
       "eventInfo": {
@@ -543,10 +617,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
           "kid": "9f327d24c66fbd84e15ab5c9ead7c7a4",
           "key": "83837185529c0c4048f81386c2d36426"
-        },
-        {
-          "channel_name": "AEW LIVE HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/54227/load-playlist.m3u8"
         }
       ]
     },
@@ -648,26 +718,6 @@
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "2026-12-31 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Kentucky vs Penn State",
-      "eventInfo": {
-        "teamA": "Kentucky",
-        "teamB": "Penn State",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47363/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4286/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-31 02:00:00 AM"
       },
       "streams": [
         {
@@ -1019,80 +1069,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
           "kid": "a49085f8da5e65af1efff0edac830b1f",
           "key": "4659bc58a85c062e3fe0c039a446fe47"
-        }
-      ]
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "D3 T20 vs D3 T20",
-      "eventInfo": {
-        "teamA": "D3 T20",
-        "teamB": "D3 T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "eventName": "D3 T20 Trophy",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "startTime": "2026-12-30 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS SD",
-          "stream_url": "http://80.97.161.64/r/d3/master.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "SCO vs THU",
-      "eventInfo": {
-        "teamA": "SCO",
-        "teamB": "THU",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-30 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
-          "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
-          "key": "e9f52066542deab0ed9c5fa3a94d1bc9"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
-          "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
-          "key": "e9f52066542deab0ed9c5fa3a94d1bc9"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "EUROSPORT HD",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/55666.m3u8"
         }
       ]
     },
