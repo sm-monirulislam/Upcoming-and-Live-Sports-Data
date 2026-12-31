@@ -2,34 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "04:43:48 AM 01-01-2027",
+  "last_update_time": "05:03:53 AM 01-01-2027",
   "total_matches": 69,
-  "live_match": 7,
+  "live_match": 4,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Cavaliers vs Clipper",
-      "eventInfo": {
-        "teamA": "Cavaliers",
-        "teamB": "Clippers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.59/hls/SBBBA.m3u8"
-        }
-      ]
-    },
     {
       "status": "LIVE",
       "Category": "Others",
@@ -59,38 +35,6 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.59/hls/UUUU.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hawks vs Buck",
-      "eventInfo": {
-        "teamA": "Hawks",
-        "teamB": "Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "NBA LIVE",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/SBBB.m3u8"
         }
       ]
     },
@@ -133,34 +77,6 @@
           "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
           "kid": "65cb9621899ef1b3815e01f9d441aa9f",
           "key": "a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Pacers vs Magic",
-      "eventInfo": {
-        "teamA": "Pacers",
-        "teamB": "Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/SBBBAA.m3u8"
         }
       ]
     },
@@ -1732,6 +1648,30 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Cavaliers vs Clipper",
+      "eventInfo": {
+        "teamA": "Cavaliers",
+        "teamB": "Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.59/hls/SBBBA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
       "Category": "Other",
       "event_name": "DARTS PDC vs DARTS PDC",
       "eventInfo": {
@@ -1767,6 +1707,38 @@
         {
           "channel_name": "XTREME+ SD",
           "stream_url": ""
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Hawks vs Buck",
+      "eventInfo": {
+        "teamA": "Hawks",
+        "teamB": "Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "NBA LIVE",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/SBBB.m3u8"
         }
       ]
     },
@@ -1891,6 +1863,34 @@
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd",
           "kid": "f60169a33f5c94aca22d7d93079bbfa1",
           "key": "888e18968c39f6e3b7fcada59b87e857"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pacers vs Magic",
+      "eventInfo": {
+        "teamA": "Pacers",
+        "teamB": "Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.44/hls/SBBBAA.m3u8"
         }
       ]
     },
