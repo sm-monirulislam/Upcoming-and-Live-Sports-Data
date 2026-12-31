@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "10:44:02 PM 31-12-2026",
+  "last_update_time": "11:03:53 PM 31-12-2026",
   "total_matches": 70,
-  "live_match": 4,
+  "live_match": 5,
   "matches": [
     {
       "status": "LIVE",
@@ -21,8 +21,16 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "kid": "d1a163914db8ffad2c3e94f979896a0d",
+          "key": "9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "channel_name": "FOX SOCCER+ HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "kid": "f8fdf8031d531408db74b2d53586a6c6",
+          "key": "a096cfe8d70581cbd649a0fb9e5c6c9f"
         }
       ]
     },
@@ -75,6 +83,26 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.59/hls/UUUU.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Hornets vs Spur",
+      "eventInfo": {
+        "teamA": "Hornets",
+        "teamB": "Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link"
         }
       ]
     },
@@ -994,26 +1022,6 @@
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "2027-01-01 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Hornets vs Spur",
-      "eventInfo": {
-        "teamA": "Hornets",
-        "teamB": "Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 12:00:00 AM"
       },
       "streams": [
         {
