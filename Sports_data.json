@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "09:23:51 PM 31-12-2026",
+  "last_update_time": "09:44:03 PM 31-12-2026",
   "total_matches": 70,
-  "live_match": 4,
+  "live_match": 3,
   "matches": [
     {
       "status": "LIVE",
@@ -27,30 +27,6 @@
         {
           "channel_name": "T SPORTS SD",
           "stream_url": "http://80.97.161.64/r/d3/master.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Ettifaq vs Al-Fayha",
-      "eventInfo": {
-        "teamA": "Al-Ettifaq",
-        "teamB": "Al-Fayha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "2026-12-31 07:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pull.niues.live/live/stream-327159_lsd.m3u8"
         }
       ]
     },
@@ -1543,6 +1519,30 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.55/hls/JJJJAA.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Ettifaq vs Al-Fayha",
+      "eventInfo": {
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Fayha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "2026-12-31 07:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pull.niues.live/live/stream-327159_lsd.m3u8"
         }
       ]
     },
