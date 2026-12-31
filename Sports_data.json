@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "10:04:04 AM 31-12-2026",
+  "last_update_time": "10:23:45 AM 31-12-2026",
   "total_matches": 43,
-  "live_match": 6,
+  "live_match": 5,
   "matches": [
     {
       "status": "LIVE",
@@ -159,40 +159,6 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Utah vs Miami Hurricane",
-      "eventInfo": {
-        "teamA": "Utah",
-        "teamB": "Miami Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47352/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/47357/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-31 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 3 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "CFB HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63714/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "CFB (2)",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63713/load-playlist.m3u8"
-        },
-        {
-          "channel_name": "CFB (3)",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63736/load-playlist.m3u8"
         }
       ]
     },
@@ -1735,6 +1701,40 @@
         {
           "channel_name": "TNA LIVE HD",
           "stream_url": "https://word.onnext.site/dailymotion/live/playlist/54.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Utah vs Miami Hurricane",
+      "eventInfo": {
+        "teamA": "Utah",
+        "teamB": "Miami Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47352/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47357/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-31 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN 3 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "kid": "d3250252765347a0c2603c6cb4869f8c",
+          "key": "0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "CFB HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63714/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "CFB (2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63713/load-playlist.m3u8"
+        },
+        {
+          "channel_name": "CFB (3)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63736/load-playlist.m3u8"
         }
       ]
     }
