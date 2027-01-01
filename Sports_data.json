@@ -2,10 +2,32 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "08:43:52 AM 01-01-2027",
+  "last_update_time": "09:03:41 AM 01-01-2027",
   "total_matches": 69,
-  "live_match": 6,
+  "live_match": 7,
   "matches": [
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Auckland vs Adelaide United",
+      "eventInfo": {
+        "teamA": "Auckland",
+        "teamB": "Adelaide United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "2027-01-01 10:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS 1",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        }
+      ]
+    },
     {
       "status": "LIVE",
       "Category": "American football",
@@ -371,28 +393,6 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no.link"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Auckland vs Adelaide United",
-      "eventInfo": {
-        "teamA": "Auckland",
-        "teamB": "Adelaide United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "2027-01-01 10:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS 1",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
         }
       ]
     },
